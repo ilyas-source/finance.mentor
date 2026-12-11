@@ -15,7 +15,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -26,7 +26,7 @@
         "name": "Почему это база знаний, а не учебный курс?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Здесь нет жёсткого расписания, домашних заданий и финального экзамена. Это живая, постоянно обновляемая база знаний на Boosty: текстовые и видеогайды выстроены в логичную цепочку от устройства денег до акций, облигаций, недвижимости и работы с кризисами, и регулярно дополняются новыми разборами."
+          "text": "Здесь нет жёсткого расписания, домашних заданий и финального экзамена. Это живая, постоянно обновляемая база знаний на Boosty: текстовые и видеогайды выстроены в логичную цепочку от устройства денег до акций, облигаций, недвижимости и работы с кризисами. Гайды регулярно дополняются новыми разборами, устаревшие данные обновляются и заменяются."
         }
       },
       {
@@ -34,7 +34,7 @@
         "name": "Чем отличается «Просто подписка» за 600 ₽ от уровня за 1 600 ₽ и как перейти выше?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "На уровне «Просто подписка» за 600 ₽ в месяц открыты первые два раздела роадмапа, теоретическая часть по акциям и облигациям, гайд по золоту, вторая часть «Гайда по кризисам» и записи публичных консультаций. Уровень «Самостоятельное обучение» за 1 600 ₽ открывает всю базу целиком, включая практические разборы и все новые выпуски. Если уровень за 600 ₽ понравится, на Boosty можно без потерь перейти выше."
+          "text": "На уровне «Просто подписка» за 600 ₽ в месяц открыты первые два раздела роадмапа, теоретическая часть по акциям и облигациям, гайд по золоту, вторая часть «Гайда по кризисам» и записи публичных консультаций. Уровень «Самостоятельное обучение» за 1 600 ₽ открывает всю базу целиком, включая практические разборы и все новые выпуски. Если захочешь открыть полную базу, уровень подписки можно сменить на Boosty."
         }
       },
       {
@@ -58,15 +58,15 @@
         "name": "У меня пока небольшая сумма или только финансовая подушка. Мне не рано?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Не рано. Первые разделы базы знаний и многие вопросы читателей посвящены именно доходу, расходам, финансовой подушке и безопасному старту без типичных ошибок."
+          "text": "Не рано. В первых разделах разбираем, как вести учёт доходов и расходов, собрать финансовую подушку и избежать типичных ошибок на старте."
         }
       },
       {
         "@type": "Question",
-        "name": "Как проходит личная консультация и с чем конкретно я уйду после неё?",
+        "name": "Как записаться на персональную консультацию и что мы обсудим?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Перед созвоном ты кратко описываешь ситуацию и вопросы в Telegram. На встрече мы разбираем счета, бюджет, действующий портфель или переход на ИП. После созвона у тебя остаётся чёткий план действий, подборка материалов под твой уровень и ответы на уточняющие вопросы в Telegram."
+          "text": "Напиши мне в Telegram — договоримся о времени созвона. Если хочешь, заранее расскажи, что тебя волнует. На встрече разберём твои вопросы, посмотрим, какие у тебя есть варианты, и наметим следующие шаги. Я подберу материалы по темам, которые мы обсудим."
         }
       },
       {
@@ -74,7 +74,7 @@
         "name": "Кому подойдёт отдельная консультация по ИП?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Специалистам из IT, которые планируют переход на работу через ИП или совмещение со второй работой. Разбираем выбор банка и бухгалтерии без лишних расходов, налоговые нюансы и способы снизить риск банковских блокировок."
+          "text": "Специалистам из IT, которые планируют переход на работу через ИП или совмещение со второй работой. Сравним расходы на банк и бухгалтерию, обсудим налоги и разберёмся, как снизить риск блокировки счёта."
         }
       },
       {
@@ -89,20 +89,23 @@
   }
   </script>
   <style>
-    /* ─── Tokens (IT Finance Editorial + Part B) ─────────────────────── */
     :root {
+      --font-serif: 'Literata', Georgia, serif;
+      --font-sans: 'Manrope', system-ui, -apple-system, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
       --bg-page: #F4F2EE;
       --bg-subtle: #EAE7E1;
       --bg-surface: #FFFFFF;
       --bg-surface-hover: #F9F8F5;
-      --bg-nav: rgba(244, 242, 238, 0.88);
+      --bg-nav: rgba(244, 242, 238, 0.92);
       --bg-overlay: rgba(244, 242, 238, 0.97);
       --bg-ink: #15171A;
       --bg-ink-hover: #272A2F;
       --bg-ink-subtle: #1F2226;
 
       --text-primary: #15171A;
-      --text-secondary: #5D6166;
+      --text-secondary: #4E5258;
       --text-muted: #6C6962;
       --text-on-ink: #F4F2EE;
       --text-on-ink-muted: #A9A6A0;
@@ -112,14 +115,10 @@
       --accent-soft: #F7EAE8;
       --accent-border: #E2C0BC;
 
-      --border: #DDD9D1;
-      --border-strong: #C5C0B6;
+      --border: #D9D4CB;
+      --border-strong: #BFB9AE;
       --border-on-ink: #2C2F34;
 
-      --tg-blue: #1E8EC8;
-      --tg-blue-hover: #1778AA;
-
-      /* Spacing scale (B2) */
       --space-0: 0px;
       --space-25: 2px;
       --space-50: 4px;
@@ -134,28 +133,20 @@
       --space-800: 80px;
       --space-900: 96px;
 
-      /* Tailwind radius values (B3) */
-      --radius-sm: 2px;
-      --radius: 4px;
-      --radius-md: 6px;
-      --radius-lg: 8px;
-      --radius-xl: 12px;
-      --radius-2xl: 16px;
-      --radius-3xl: 24px;
+      --radius-xs: 4px;
+      --radius-sm: 6px;
+      --radius-md: 8px;
+      --radius-lg: 10px;
       --radius-full: 9999px;
 
-      /* Motion (B7) */
       --ease: cubic-bezier(0.22, 1, 0.36, 1);
-      --duration-layout: 500ms;
-      --duration-reveal: 700ms;
-      --duration-ui: 300ms;
+      --duration-ui: 220ms;
     }
 
-    /* ─── Base & Reset ───────────────────────────────────────────────── */
     *, *::before, *::after {
       box-sizing: border-box;
-      margin: var(--space-0);
-      padding: var(--space-0);
+      margin: 0;
+      padding: 0;
     }
 
     html {
@@ -165,10 +156,11 @@
     }
 
     body {
-      font-family: 'Manrope', system-ui, sans-serif;
+      font-family: var(--font-sans);
       font-style: normal;
       background-color: var(--bg-page);
       color: var(--text-primary);
+      line-height: 1.5;
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
       overflow-x: clip;
@@ -205,15 +197,21 @@
       white-space: nowrap;
     }
 
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
     .skip-link {
       position: fixed;
       top: var(--space-200);
       left: var(--space-200);
       z-index: 200;
       padding: var(--space-75) var(--space-100);
-      border-radius: var(--radius-lg);
+      border-radius: var(--radius-sm);
       background-color: var(--bg-ink);
       color: var(--text-on-ink);
+      font-size: 14px;
+      font-weight: 500;
       transform: translateY(-160px);
       opacity: 0;
       transition: transform var(--duration-ui) var(--ease), opacity var(--duration-ui) var(--ease);
@@ -224,107 +222,109 @@
       opacity: 1;
     }
 
-    /* ─── Named Text Styles (B1) ─────────────────────────────────────── */
-    .heading-1 {
-      font-size: 60px;
-      line-height: 60px;
-      font-weight: 600;
-      letter-spacing: -0.03em;
-      text-wrap: balance;
-    }
-
-    .heading-2 {
-      font-size: 48px;
-      line-height: 48px;
-      font-weight: 600;
+    /* ─── Типографика ────────────────────────────────────────────────── */
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: 52px;
+      line-height: 58px;
+      font-weight: 500;
       letter-spacing: -0.025em;
+      color: var(--text-primary);
       text-wrap: balance;
     }
 
-    .heading-3 {
-      font-size: 36px;
-      line-height: 40px;
-      font-weight: 600;
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 34px;
+      line-height: 42px;
+      font-weight: 500;
       letter-spacing: -0.02em;
+      color: var(--text-primary);
       text-wrap: balance;
     }
 
-    .heading-4 {
-      font-size: 30px;
-      line-height: 36px;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      text-wrap: balance;
-    }
-
-    .heading-5 {
-      font-size: 24px;
-      line-height: 32px;
-      font-weight: 600;
-      letter-spacing: -0.015em;
-      text-wrap: balance;
-    }
-
-    .heading-6 {
+    .sub-title {
       font-size: 20px;
       line-height: 28px;
       font-weight: 600;
       letter-spacing: -0.01em;
+      color: var(--text-primary);
       text-wrap: balance;
     }
 
-    .title-1 { font-size: 20px; line-height: 28px; font-weight: 500; text-wrap: balance; }
-    .title-2 { font-size: 18px; line-height: 28px; font-weight: 500; text-wrap: pretty; }
-    .title-3 { font-size: 16px; line-height: 24px; font-weight: 500; text-wrap: balance; }
-    .title-4 { font-size: 14px; line-height: 20px; font-weight: 500; text-wrap: balance; }
-    .title-5 { font-size: 12px; line-height: 16px; font-weight: 500; }
+    .lead-text {
+      font-size: 18px;
+      line-height: 28px;
+      font-weight: 400;
+      color: var(--text-secondary);
+      text-wrap: pretty;
+    }
 
-    .body-1 { font-size: 16px; line-height: 24px; font-weight: 600; text-wrap: pretty; }
-    .body-2 { font-size: 16px; line-height: 24px; font-weight: 500; text-wrap: pretty; }
-    .body-3 { font-size: 16px; line-height: 24px; font-weight: 400; text-wrap: pretty; }
-    .body-4 { font-size: 14px; line-height: 20px; font-weight: 600; text-wrap: pretty; }
-    .body-5 { font-size: 14px; line-height: 20px; font-weight: 500; text-wrap: pretty; }
-    .body-6 { font-size: 14px; line-height: 20px; font-weight: 400; text-wrap: pretty; }
+    .body-text {
+      font-size: 15px;
+      line-height: 24px;
+      font-weight: 400;
+      color: var(--text-secondary);
+      text-wrap: pretty;
+    }
 
-    .button-lg { font-size: 18px; line-height: 28px; font-weight: 600; }
-    .button-md { font-size: 16px; line-height: 24px; font-weight: 600; }
-    .button-sm { font-size: 14px; line-height: 20px; font-weight: 600; }
-    .button-xsm { font-size: 12px; line-height: 16px; font-weight: 600; }
+    .body-sm {
+      font-size: 14px;
+      line-height: 21px;
+      font-weight: 400;
+      color: var(--text-secondary);
+      text-wrap: pretty;
+    }
 
-    .caption-1 { font-size: 14px; line-height: 20px; font-weight: 500; }
-    .caption-2 { font-size: 14px; line-height: 20px; font-weight: 400; }
-    .caption-3 { font-size: 12px; line-height: 16px; font-weight: 600; }
-    .caption-4 { font-size: 12px; line-height: 16px; font-weight: 500; }
-    .caption-5 { font-size: 12px; line-height: 16px; font-weight: 400; }
+    .mono-label {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 18px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
+    }
+
+    .caption-text {
+      font-size: 13px;
+      line-height: 18px;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
 
     @media (max-width: 640px) {
-      .heading-1 {
-        font-size: 30px;
-        line-height: 36px;
+      .hero-title {
+        font-size: 34px;
+        line-height: 40px;
       }
 
-      .heading-2 {
-        font-size: 30px;
-        line-height: 36px;
+      .section-title {
+        font-size: 26px;
+        line-height: 32px;
       }
 
-      .heading-3 {
-        font-size: 30px;
-        line-height: 36px;
+      .sub-title {
+        font-size: 18px;
+        line-height: 25px;
+      }
+
+      .lead-text {
+        font-size: 16px;
+        line-height: 25px;
       }
     }
 
-    /* ─── Layout & Surfaces ──────────────────────────────────────────── */
+    /* ─── Контейнер и секции ─────────────────────────────────────────── */
     .container {
       width: 100%;
       max-width: 1120px;
-      margin: var(--space-0) auto;
-      padding: var(--space-0) var(--space-300);
+      margin: 0 auto;
+      padding: 0 var(--space-300);
     }
 
     .section {
-      padding: var(--space-900) var(--space-0);
-      scroll-margin-top: var(--space-900);
+      padding: var(--space-900) 0;
+      scroll-margin-top: var(--space-700);
     }
 
     .section-subtle {
@@ -333,30 +333,20 @@
 
     .section-header {
       max-width: 680px;
-      margin-bottom: var(--space-600);
+      margin-bottom: var(--space-500);
       display: flex;
       flex-direction: column;
       gap: var(--space-100);
     }
 
-    .section-kicker {
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    .section-lead {
-      color: var(--text-secondary);
-    }
-
     @media (max-width: 640px) {
       .container {
-        padding: var(--space-0) var(--space-200);
+        padding: 0 var(--space-200);
       }
 
       .section {
-        padding: var(--space-700) var(--space-0);
-        scroll-margin-top: var(--space-800);
+        padding: var(--space-700) 0;
+        scroll-margin-top: var(--space-700);
       }
 
       .section-header {
@@ -364,16 +354,16 @@
       }
     }
 
-    /* ─── Buttons & Icons (B2, B6, B9) ──────────────────────────────── */
+    /* ─── Кнопки и ссылки ────────────────────────────────────────────── */
     .icon {
-      width: 20px;
-      height: 20px;
+      width: 18px;
+      height: 18px;
       flex-shrink: 0;
     }
 
     .icon-sm {
-      width: 16px;
-      height: 16px;
+      width: 15px;
+      height: 15px;
       flex-shrink: 0;
     }
 
@@ -382,9 +372,9 @@
       align-items: center;
       justify-content: center;
       gap: var(--space-75);
-      padding: var(--space-75) var(--space-100);
-      border-radius: var(--radius-lg);
+      border-radius: var(--radius-sm);
       border: 1px solid transparent;
+      font-weight: 600;
       white-space: nowrap;
       transition:
         background-color var(--duration-ui) var(--ease),
@@ -394,7 +384,25 @@
     }
 
     .btn:active {
-      transform: scale(0.98);
+      transform: scale(0.99);
+    }
+
+    .btn-lg {
+      padding: 12px 20px;
+      font-size: 16px;
+      line-height: 22px;
+    }
+
+    .btn-md {
+      padding: 10px 16px;
+      font-size: 15px;
+      line-height: 20px;
+    }
+
+    .btn-sm {
+      padding: 7px 12px;
+      font-size: 14px;
+      line-height: 18px;
     }
 
     .btn-primary {
@@ -406,31 +414,6 @@
     .btn-primary:hover {
       background-color: var(--bg-ink-hover);
       border-color: var(--bg-ink-hover);
-      transform: translateY(-2px);
-    }
-
-    .btn-telegram {
-      background-color: var(--tg-blue);
-      color: #FFFFFF;
-      border-color: var(--tg-blue);
-    }
-
-    .btn-telegram:hover {
-      background-color: var(--tg-blue-hover);
-      border-color: var(--tg-blue-hover);
-      transform: translateY(-2px);
-    }
-
-    .btn-accent {
-      background-color: var(--accent);
-      color: var(--text-on-ink);
-      border-color: var(--accent);
-    }
-
-    .btn-accent:hover {
-      background-color: var(--accent-ink);
-      border-color: var(--accent-ink);
-      transform: translateY(-2px);
     }
 
     .btn-secondary {
@@ -442,76 +425,69 @@
     .btn-secondary:hover {
       background-color: var(--bg-surface-hover);
       border-color: var(--text-primary);
-      transform: translateY(-2px);
     }
 
-    .btn-light {
-      background-color: var(--text-on-ink);
+    .inline-link {
       color: var(--text-primary);
-      border-color: var(--text-on-ink);
+      text-decoration: underline;
+      text-decoration-color: var(--border-strong);
+      text-underline-offset: 3px;
+      transition: color var(--duration-ui) var(--ease), text-decoration-color var(--duration-ui) var(--ease);
     }
 
-    .btn-light:hover {
-      background-color: var(--bg-surface);
-      border-color: var(--bg-surface);
-      transform: translateY(-2px);
+    .inline-link:hover {
+      color: var(--accent-ink);
+      text-decoration-color: var(--accent-ink);
     }
 
-    .btn-ghost-dark {
-      background-color: transparent;
-      color: var(--text-on-ink);
-      border-color: var(--border-on-ink);
-    }
-
-    .btn-ghost-dark:hover {
-      background-color: var(--bg-ink-subtle);
-      border-color: var(--text-on-ink-muted);
-      transform: translateY(-2px);
-    }
-
-    /* ─── Floating Navigation (B7) ───────────────────────────────────── */
+    /* ─── Шапка ──────────────────────────────────────────────────────── */
     .site-header {
-      position: fixed;
-      top: var(--space-200);
-      left: 50%;
-      transform: translateX(-50%);
+      position: sticky;
+      top: 0;
       z-index: 120;
-      width: fit-content;
-      max-width: calc(100% - 32px);
+      width: 100%;
+      background-color: var(--bg-nav);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
     }
 
     .nav-bar {
       display: flex;
       align-items: center;
+      justify-content: space-between;
       gap: var(--space-200);
-      padding: var(--space-75);
-      border-radius: var(--radius-2xl);
-      background-color: var(--bg-nav);
-      border: 1px solid var(--border);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
+      min-height: 64px;
     }
 
     .nav-brand {
       display: inline-flex;
-      align-items: center;
-      gap: var(--space-75);
-      padding: var(--space-75) var(--space-100);
-      border-radius: var(--radius-lg);
+      align-items: baseline;
+      gap: var(--space-100);
       white-space: nowrap;
-      transition: background-color var(--duration-ui) var(--ease);
     }
 
-    .nav-brand:hover {
-      background-color: var(--bg-surface-hover);
+    .nav-brand-name {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      line-height: 24px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
     }
 
-    .brand-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: var(--radius-full);
-      background-color: var(--accent);
-      flex-shrink: 0;
+    .nav-brand-sep,
+    .nav-brand-author {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: none;
+    }
+
+    @media (min-width: 1040px) {
+      .nav-brand-sep,
+      .nav-brand-author {
+        display: inline;
+      }
     }
 
     .nav-links {
@@ -521,37 +497,42 @@
     }
 
     .nav-link {
-      padding: var(--space-75) var(--space-100);
-      border-radius: var(--radius-lg);
+      position: relative;
+      padding: 8px 10px;
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 500;
       color: var(--text-secondary);
       white-space: nowrap;
-      transition:
-        background-color var(--duration-ui) var(--ease),
-        color var(--duration-ui) var(--ease);
+      transition: color var(--duration-ui) var(--ease);
     }
 
     .nav-link:hover {
-      background-color: var(--bg-surface-hover);
       color: var(--text-primary);
     }
 
     .nav-link.is-active {
-      background-color: var(--bg-surface);
       color: var(--text-primary);
+      box-shadow: inset 0 -2px 0 var(--accent);
     }
 
     .nav-actions {
       display: flex;
       align-items: center;
       gap: var(--space-75);
+      flex-shrink: 0;
+    }
+
+    .nav-cta-short {
+      display: none;
     }
 
     .nav-toggle {
       display: none;
-      width: 36px;
-      height: 36px;
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--border);
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
       background-color: var(--bg-surface);
       align-items: center;
       justify-content: center;
@@ -566,8 +547,7 @@
     .nav-toggle-line {
       position: absolute;
       width: 16px;
-      height: 2px;
-      border-radius: var(--radius-full);
+      height: 1.5px;
       background-color: var(--text-primary);
       transition: transform var(--duration-ui) var(--ease);
     }
@@ -593,15 +573,15 @@
       inset: 0;
       z-index: 110;
       background-color: var(--bg-overlay);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       display: flex;
       flex-direction: column;
       justify-content: center;
       padding: var(--space-800) var(--space-300) var(--space-500);
       opacity: 0;
       pointer-events: none;
-      transition: opacity var(--duration-layout) var(--ease);
+      transition: opacity var(--duration-ui) var(--ease);
     }
 
     .mobile-menu.is-open {
@@ -612,55 +592,36 @@
     .mobile-menu-list {
       display: flex;
       flex-direction: column;
-      gap: var(--space-200);
-      max-width: 360px;
+      max-width: 400px;
       width: 100%;
-      margin: var(--space-0) auto;
+      margin: 0 auto;
+      border-top: 1px solid var(--border-strong);
     }
 
     .mobile-menu-item {
-      opacity: 0;
-      transform: translateY(24px);
-      transition:
-        transform var(--duration-layout) var(--ease),
-        opacity var(--duration-layout) var(--ease);
+      border-bottom: 1px solid var(--border);
     }
 
-    .mobile-menu.is-open .mobile-menu-item {
-      opacity: 1;
-      transform: translateY(0);
+    .mobile-menu-item-cta {
+      border-bottom: 0;
+      padding-top: var(--space-300);
     }
-
-    .mobile-menu.is-open .mobile-menu-item:nth-child(1) { transition-delay: 0ms; }
-    .mobile-menu.is-open .mobile-menu-item:nth-child(2) { transition-delay: 60ms; }
-    .mobile-menu.is-open .mobile-menu-item:nth-child(3) { transition-delay: 120ms; }
-    .mobile-menu.is-open .mobile-menu-item:nth-child(4) { transition-delay: 180ms; }
-    .mobile-menu.is-open .mobile-menu-item:nth-child(5) { transition-delay: 240ms; }
-    .mobile-menu.is-open .mobile-menu-item:nth-child(6) { transition-delay: 300ms; }
 
     .mobile-menu-link {
-      display: block;
-      padding: var(--space-100) var(--space-200);
-      border-radius: var(--radius-xl);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 4px;
+      font-size: 18px;
+      font-weight: 500;
       color: var(--text-primary);
-      border: 1px solid var(--border);
-      background-color: var(--bg-surface);
     }
 
     .mobile-menu-cta {
       width: 100%;
     }
 
-    @media (max-width: 860px) {
-      .site-header {
-        width: calc(100% - 32px);
-      }
-
-      .nav-bar {
-        width: 100%;
-        justify-content: space-between;
-      }
-
+    @media (max-width: 960px) {
       .nav-links {
         display: none;
       }
@@ -670,26 +631,29 @@
       }
     }
 
-    @media (max-width: 440px) {
-      .nav-cta-text {
+    @media (max-width: 480px) {
+      .nav-cta-full {
         display: none;
+      }
+
+      .nav-cta-short {
+        display: inline;
       }
     }
 
-    /* ─── Hero (B5) ──────────────────────────────────────────────────── */
+    /* ─── Hero ───────────────────────────────────────────────────────── */
     .hero {
-      padding: calc(var(--space-900) + var(--space-400)) var(--space-0) var(--space-800);
+      padding: var(--space-700) 0 var(--space-800);
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: minmax(0, 680px) minmax(0, 1fr);
-      gap: var(--space-400);
-      align-items: center;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      gap: var(--space-600);
+      align-items: start;
     }
 
     .hero-copy {
-      max-width: 680px;
       display: flex;
       flex-direction: column;
       align-items: flex-start;
@@ -703,8 +667,8 @@
     }
 
     .hero-author-avatar {
-      width: 48px;
-      height: 48px;
+      width: 44px;
+      height: 44px;
       border-radius: var(--radius-full);
       border: 1px solid var(--border-strong);
       object-fit: cover;
@@ -718,202 +682,157 @@
       gap: var(--space-25);
     }
 
-    .hero-author-tag {
-      color: var(--accent-ink);
+    .hero-author-name {
+      font-size: 14px;
+      line-height: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
     }
 
-    .hero-title {
-      max-width: 680px;
-      background-image: linear-gradient(90deg, #000000 0%, #666666 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+    .hero-author-role {
+      font-size: 13px;
+      line-height: 18px;
+      color: var(--text-muted);
     }
 
     .hero-lead {
-      max-width: 680px;
+      max-width: 640px;
       display: flex;
       flex-direction: column;
       gap: var(--space-100);
-    }
-
-    .hero-subtitle {
-      max-width: 680px;
-      color: var(--text-secondary);
     }
 
     .hero-cta-wrap {
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: var(--space-200);
+      gap: var(--space-100);
+      width: 100%;
     }
 
-    .hero-cta-buttons {
+    .hero-actions {
       display: flex;
-      flex-direction: column;
-      align-items: flex-start;
+      flex-wrap: wrap;
+      align-items: center;
       gap: var(--space-100);
     }
 
-    .hero-proof {
+    .hero-direct-note {
+      font-size: 14px;
+      line-height: 20px;
       color: var(--text-muted);
     }
 
-    .inline-link {
+    .hero-aside {
+      border-left: 1px solid var(--border);
+      padding-left: var(--space-400);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hero-aside-label {
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: var(--space-100);
+    }
+
+    .crisis-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--border);
+      border-left: 1px solid var(--border);
+      margin-bottom: var(--space-100);
+    }
+
+    .crisis-year {
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+      padding: 8px 10px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
       color: var(--text-primary);
-      text-decoration: underline;
-      text-underline-offset: 2px;
+      text-align: center;
+    }
+
+    #crisis-detail:not(:empty) { margin-bottom: var(--space-100); }
+    .crisis-year[aria-pressed="true"] { box-shadow: inset 0 -2px var(--accent); }
+
+    .crisis-year-current {
+      color: var(--accent-ink);
+      background-color: var(--accent-soft);
+    }
+
+    .hero-aside-fact {
+      font-size: 14px;
+      line-height: 21px;
+      color: var(--text-secondary);
+    }
+
+    .hero-nav-list {
+      border-top: 1px solid var(--border);
+      padding-top: var(--space-200);
+      margin-top: var(--space-300);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hero-nav-item + .hero-nav-item {
+      border-top: 1px solid var(--border);
+    }
+
+    .hero-nav-link {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--space-100);
+      padding: var(--space-100) 0;
       transition: color var(--duration-ui) var(--ease);
     }
 
-    .inline-link:hover {
+    .hero-nav-link:hover .hero-nav-title {
       color: var(--accent-ink);
     }
 
-    .preview-card {
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-3xl);
-      padding: var(--space-200);
+    .hero-nav-main {
       display: flex;
-      flex-direction: column;
-      gap: var(--space-200);
-    }
-
-    .preview-box {
-      background-color: var(--bg-page);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: var(--space-200);
-      display: flex;
-      flex-direction: column;
+      align-items: baseline;
       gap: var(--space-100);
     }
 
-    .preview-box-link {
-      transition:
-        background-color var(--duration-ui) var(--ease),
-        border-color var(--duration-ui) var(--ease),
-        transform var(--duration-ui) var(--ease);
-    }
-
-    .preview-box-link:hover {
-      background-color: var(--bg-surface);
-      border-color: var(--border-strong);
-      transform: translateY(-2px);
-    }
-
-    .preview-box-link:active {
-      transform: scale(0.98);
-    }
-
-    .preview-meta-link {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-50);
-    }
-
-    .preview-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: var(--space-100);
-    }
-
-    .preview-channel {
-      display: flex;
-      align-items: center;
-      gap: var(--space-100);
-    }
-
-    .preview-avatar {
-      width: 40px;
-      height: 40px;
-      border-radius: var(--radius-lg);
-      background-color: var(--bg-ink);
-      color: var(--text-on-ink);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+    .hero-nav-num {
+      color: var(--accent);
       flex-shrink: 0;
     }
 
-    .preview-meta {
-      color: var(--text-muted);
-    }
-
-    .preview-badge {
-      padding: var(--space-50) var(--space-100);
-      border-radius: var(--radius-lg);
-      background-color: var(--accent-soft);
-      border: 1px solid var(--accent-border);
-      color: var(--accent-ink);
-      white-space: nowrap;
-    }
-
-    .preview-topics {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-75);
-      margin-top: var(--space-50);
-    }
-
-    .topic-tag {
-      padding: var(--space-50) var(--space-100);
-      border-radius: var(--radius-lg);
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-    }
-
-    .preview-channels-list {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-50);
-    }
-
-    .preview-channel-link {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: var(--space-100);
-      padding: var(--space-75);
-      border-radius: var(--radius-lg);
-      border: 1px solid transparent;
-      color: var(--text-secondary);
-      transition:
-        background-color var(--duration-ui) var(--ease),
-        border-color var(--duration-ui) var(--ease),
-        color var(--duration-ui) var(--ease),
-        transform var(--duration-ui) var(--ease);
-    }
-
-    .preview-channel-link:hover {
-      background-color: var(--bg-surface);
-      border-color: var(--border);
+    .hero-nav-title {
+      font-size: 15px;
+      line-height: 22px;
+      font-weight: 600;
       color: var(--text-primary);
+      transition: color var(--duration-ui) var(--ease);
     }
 
-    .preview-channel-link:active {
-      transform: scale(0.98);
-    }
-
-    .preview-channel-body {
-      display: flex;
-      align-items: flex-start;
-      gap: var(--space-100);
-    }
-
-    .preview-channel-icon {
-      color: var(--accent);
-      margin-top: var(--space-25);
-    }
-
-    .preview-channel-arrow {
+    .hero-nav-desc {
+      font-size: 13px;
+      line-height: 19px;
       color: var(--text-muted);
-      margin-top: var(--space-25);
+      margin-top: 2px;
+    }
+
+    .hero-nav-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 22px;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     @media (max-width: 960px) {
@@ -921,19 +840,266 @@
         grid-template-columns: 1fr;
         gap: var(--space-500);
       }
+
+      .hero-aside {
+        border-left: 0;
+        border-top: 1px solid var(--border);
+        padding-left: 0;
+        padding-top: var(--space-300);
+      }
     }
 
     @media (max-width: 640px) {
       .hero {
-        padding: calc(var(--space-800) + var(--space-200)) var(--space-0) var(--space-600);
+        padding: var(--space-500) 0 var(--space-600);
       }
 
-      .hero-copy {
-        gap: var(--space-200);
+      .hero-actions {
+        width: 100%;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
       }
     }
 
-    /* ─── Cards Grid ─────────────────────────────────────────────────── */
+    /* ─── Редакционные сетки (Задачи и Подход) ───────────────────────── */
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-500) var(--space-600);
+    }
+
+    .editorial-item {
+      border-top: 1px solid var(--border-strong);
+      padding-top: var(--space-200);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-100);
+    }
+
+    .editorial-num {
+      color: var(--accent);
+    }
+
+    .dash-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-75);
+    }
+
+    .dash-item {
+      position: relative;
+      padding-left: 18px;
+      font-size: 15px;
+      line-height: 23px;
+      color: var(--text-secondary);
+    }
+
+    .dash-item::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    @media (max-width: 820px) {
+      .editorial-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-400);
+      }
+    }
+
+    /* ─── Оглавление базы знаний и фильтр уровней ────────────────────── */
+    .tier-controls {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-100);
+      margin-bottom: var(--space-400);
+    }
+
+    .tier-filter {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 4px;
+      border-radius: var(--radius-md);
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+    }
+
+    .tier-btn {
+      padding: 7px 14px;
+      border-radius: var(--radius-xs);
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition:
+        background-color var(--duration-ui) var(--ease),
+        color var(--duration-ui) var(--ease);
+    }
+
+    .tier-btn:hover {
+      color: var(--text-primary);
+    }
+
+    .tier-btn[aria-pressed="true"] {
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      font-weight: 600;
+      box-shadow: 0 1px 2px rgba(21, 23, 26, 0.06);
+    }
+
+    .tier-summary {
+      font-size: 14px;
+      line-height: 20px;
+      color: var(--text-muted);
+    }
+
+    .roadmap-list {
+      border-top: 1px solid var(--border-strong);
+    }
+
+    .roadmap-row {
+      display: grid;
+      grid-template-columns: minmax(240px, 0.85fr) minmax(0, 1.4fr);
+      gap: var(--space-400);
+      padding: var(--space-300) 0;
+      border-bottom: 1px solid var(--border);
+      transition: opacity var(--duration-ui) var(--ease);
+    }
+
+    .roadmap-head {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .roadmap-meta {
+      display: flex;
+      align-items: center;
+      gap: var(--space-100);
+      flex-wrap: wrap;
+    }
+
+    .roadmap-num {
+      color: var(--accent);
+    }
+
+    .roadmap-access {
+      color: var(--text-muted);
+    }
+
+    .roadmap-topics {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-100);
+    }
+
+    .roadmap-topic {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-200);
+      font-size: 15px;
+      line-height: 23px;
+      color: var(--text-primary);
+      padding-left: 18px;
+      position: relative;
+      transition: opacity var(--duration-ui) var(--ease);
+    }
+
+    .roadmap-topic::before {
+      content: "·";
+      position: absolute;
+      left: 4px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .topic-tier-badge {
+      display: none;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      line-height: 16px;
+      padding: 2px 7px;
+      border-radius: var(--radius-xs);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .roadmap-list[data-active-filter="free"] .roadmap-row:not(:has([data-tier="free"])),
+    .roadmap-list[data-active-filter="free"] .roadmap-access,
+    .roadmap-list[data-active-filter="free"] .roadmap-topic:not([data-tier="free"]),
+    .roadmap-list:not([data-active-filter="free"]) .roadmap-row:not([data-row-tier="free"]) .roadmap-topic[data-tier="free"] {
+      display: none;
+    }
+
+    .roadmap-list:not([data-active-filter="1600"]) .property-guides-full,
+    .roadmap-list[data-active-filter="1600"] .property-guides-basic {
+      display: none;
+    }
+
+    /* Состояние фильтра "600" */
+    .roadmap-list[data-active-filter="600"] .roadmap-row[data-row-tier="1600"] .roadmap-head {
+      opacity: 0.45;
+    }
+
+    .roadmap-list[data-active-filter="600"] .roadmap-topic[data-tier="1600"] {
+      opacity: 0.42;
+      color: var(--text-secondary);
+    }
+
+    .roadmap-list[data-active-filter="600"] .roadmap-topic[data-tier="1600"] .topic-tier-badge {
+      display: inline-block;
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      background-color: var(--bg-subtle);
+    }
+
+    .roadmap-list[data-active-filter="600"] .roadmap-topic[data-tier="600"]::before {
+      color: var(--accent);
+    }
+
+    /* Состояние фильтра "1600" */
+    .roadmap-list[data-active-filter="1600"] .roadmap-topic[data-tier="1600"]::before,
+    .roadmap-list[data-active-filter="1600"] .roadmap-topic[data-tier-split="true"]::before {
+      color: var(--accent);
+    }
+
+    @media (max-width: 820px) {
+      .roadmap-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-200);
+        padding: var(--space-200) 0;
+      }
+
+      .roadmap-topic {
+        flex-direction: column;
+        gap: 4px;
+      }
+    }
+
+    /* ─── Открытые каналы ────────────────────────────────────────────── */
+    .open-channels-wrap {
+      margin-top: var(--space-600);
+      padding-top: var(--space-400);
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-300);
+      scroll-margin-top: var(--space-700);
+    }
+
+    .open-channels-head {
+      max-width: 680px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-75);
+    }
+
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -946,104 +1112,56 @@
       gap: var(--space-300);
     }
 
-    .card {
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-3xl);
-      padding: var(--space-400);
+    .channel-link-card {
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
       gap: var(--space-200);
-      transition:
-        border-color var(--duration-ui) var(--ease),
-        transform var(--duration-layout) var(--ease);
+      padding: var(--space-300);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background-color: var(--bg-surface);
+      transition: border-color var(--duration-ui) var(--ease);
     }
 
-    .card:hover {
-      border-color: var(--border-strong);
-      transform: translateY(-2px);
+    .channel-link-card:hover {
+      border-color: var(--text-primary);
     }
 
-    .card-featured {
-      border-color: var(--accent-border);
-      background-color: var(--accent-soft);
-    }
-
-    .card-featured:hover {
-      border-color: var(--accent);
-    }
-
-    .card-head-row {
+    .channel-card-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: var(--space-100);
-      flex-wrap: wrap;
     }
 
-    .card-index {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: fit-content;
-      padding: var(--space-50) var(--space-100);
-      border-radius: var(--radius-lg);
-      background-color: var(--bg-page);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-    }
-
-    .card-badge-accent {
-      display: inline-flex;
-      align-items: center;
-      padding: var(--space-50) var(--space-100);
-      border-radius: var(--radius-lg);
-      background-color: var(--accent-soft);
-      border: 1px solid var(--accent-border);
-      color: var(--accent-ink);
-      white-space: nowrap;
-    }
-
-    .card-badge-surface {
-      display: inline-flex;
-      align-items: center;
-      padding: var(--space-50) var(--space-100);
-      border-radius: var(--radius-lg);
-      background-color: var(--bg-surface);
-      border: 1px solid var(--accent-border);
-      color: var(--accent-ink);
-      white-space: nowrap;
-    }
-
-    .card-icon-box {
-      width: 40px;
-      height: 40px;
-      border-radius: var(--radius-lg);
-      background-color: var(--bg-page);
-      border: 1px solid var(--border);
-      color: var(--text-primary);
+    .channel-card-title-row {
       display: flex;
       align-items: center;
-      justify-content: center;
+      gap: var(--space-100);
+    }
+
+    .channel-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-strong);
+      object-fit: cover;
+      object-position: center 20%;
       flex-shrink: 0;
     }
 
-    .card-list {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-100);
+    .channel-handle {
+      color: var(--text-muted);
     }
 
-    .card-list-item {
-      display: flex;
-      align-items: flex-start;
-      gap: var(--space-100);
-      color: var(--text-secondary);
-    }
-
-    .card-list-icon {
-      color: var(--accent);
-      margin-top: var(--space-25);
+    .channel-cta-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent-ink);
     }
 
     @media (max-width: 900px) {
@@ -1053,233 +1171,280 @@
       }
     }
 
-    @media (max-width: 640px) {
-      .card {
-        padding: var(--space-200);
-      }
-    }
-
-    /* ─── Open Free Channels Strip ───────────────────────────────────── */
-    .open-channels-wrap {
-      margin-top: var(--space-500);
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-300);
-    }
-
-    .open-channels-head {
-      max-width: 680px;
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-75);
-    }
-
-    .channel-card {
-      justify-content: space-between;
-    }
-
-    .channel-card-top {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-200);
-    }
-
-    .channel-card-head {
-      display: flex;
-      align-items: center;
-      gap: var(--space-100);
-    }
-
-    .channel-avatar {
-      width: 40px;
-      height: 40px;
-      border-radius: var(--radius-full);
-      border: 1px solid var(--border-strong);
-      object-fit: cover;
-      object-position: center 20%;
-      flex-shrink: 0;
-    }
-
-    /* ─── Tagline Reveal (B11) ───────────────────────────────────────── */
+    /* ─── Манифест ───────────────────────────────────────────────────── */
     .tagline-section {
       background-color: var(--bg-ink);
       color: var(--text-on-ink);
-      padding: var(--space-900) var(--space-0);
+      padding: var(--space-900) 0;
     }
 
-    .tagline-wrap {
-      max-width: 680px;
+    .tagline-quote {
+      max-width: 780px;
+      border-left: 2px solid var(--accent);
+      padding-left: var(--space-400);
       display: flex;
       flex-direction: column;
       gap: var(--space-300);
     }
 
-    .tagline-kicker {
+    .tagline-text {
+      font-family: var(--font-serif);
+      font-size: 38px;
+      line-height: 48px;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      color: var(--text-on-ink);
+      text-wrap: balance;
+    }
+
+    .tagline-author {
       color: var(--text-on-ink-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    .tagline-word {
-      opacity: 0.28;
-      transition: opacity var(--duration-layout) var(--ease);
-    }
-
-    .tagline-word.is-active {
-      opacity: 1;
     }
 
     @media (max-width: 640px) {
       .tagline-section {
-        padding: var(--space-700) var(--space-0);
+        padding: var(--space-700) 0;
+      }
+
+      .tagline-quote {
+        padding-left: var(--space-200);
+      }
+
+      .tagline-text {
+        font-size: 24px;
+        line-height: 32px;
       }
     }
 
-    /* ─── Pricing / Boosty & Personal Formats ────────────────────────── */
-    .format-card {
+    /* ─── Тарифы Boosty и личная работа ──────────────────────────────── */
+    .tier-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-400);
+      display: flex;
+      flex-direction: column;
       justify-content: space-between;
+      gap: var(--space-300);
     }
 
-    .format-top {
+    .tier-card-featured {
+      border-color: var(--border-strong);
+      border-top: 3px solid var(--accent);
+    }
+
+    .tier-top {
       display: flex;
       flex-direction: column;
       gap: var(--space-200);
     }
 
-    .format-head {
+    .tier-head {
       display: flex;
-      align-items: flex-start;
+      align-items: baseline;
       justify-content: space-between;
       gap: var(--space-100);
       flex-wrap: wrap;
     }
 
-    .format-desc {
+    .tier-tag {
+      color: var(--text-muted);
+    }
+
+    .tier-tag-accent {
+      color: var(--accent-ink);
+    }
+
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-100);
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-100);
+      font-size: 14px;
+      line-height: 21px;
       color: var(--text-secondary);
     }
 
-    .format-bottom {
+    .check-icon {
+      color: var(--accent);
+      margin-top: 3px;
+    }
+
+    .tier-bottom {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: var(--space-200);
       padding-top: var(--space-200);
+      border-top: 1px solid var(--border);
       flex-wrap: wrap;
     }
 
-    .format-price-row {
+    .price-row {
       display: flex;
       align-items: baseline;
-      gap: var(--space-75);
+      gap: 6px;
     }
 
-    .format-unit {
+    .price-value {
+      font-family: var(--font-serif);
+      font-size: 36px;
+      line-height: 40px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: var(--text-primary);
+    }
+
+    .price-unit {
+      font-size: 14px;
       color: var(--text-muted);
     }
 
-    .risk-box {
+    .risk-note {
       margin-top: var(--space-400);
-      background-color: var(--accent-soft);
-      border: 1px solid var(--accent-border);
-      border-radius: var(--radius-3xl);
-      padding: var(--space-400);
-      display: flex;
-      align-items: flex-start;
-      gap: var(--space-200);
-    }
-
-    .risk-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: var(--radius-lg);
-      background-color: var(--bg-surface);
-      border: 1px solid var(--accent-border);
-      color: var(--accent);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .risk-copy {
+      border-left: 2px solid var(--accent);
+      background-color: var(--bg-subtle);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: 16px 20px;
       display: flex;
       flex-direction: column;
-      gap: var(--space-75);
+      gap: 6px;
     }
 
-    .risk-copy p {
-      color: var(--text-secondary);
+    .risk-note-title {
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 600;
+      color: var(--text-primary);
     }
 
-    .process-strip {
+    .risk-note-actions {
+      margin-top: 4px;
+    }
+
+    .process-bar {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-300);
+      padding: var(--space-200) 0;
+      border-top: 1px solid var(--border-strong);
+      border-bottom: 1px solid var(--border);
       margin-bottom: var(--space-400);
     }
 
-    @media (max-width: 640px) {
-      .risk-box {
-        padding: var(--space-200);
-        flex-direction: column;
+    .process-step {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .process-step-head {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .process-step-num {
+      color: var(--accent);
+    }
+
+    .process-step-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .personal-direct-note {
+      margin-top: var(--space-300);
+      font-size: 14px;
+      line-height: 21px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 820px) {
+      .process-bar {
+        grid-template-columns: 1fr;
+        gap: var(--space-200);
       }
     }
 
-    /* ─── Reviews ────────────────────────────────────────────────────── */
+    @media (max-width: 640px) {
+      .tier-card {
+        padding: var(--space-300) var(--space-200);
+      }
+    }
+
+    /* ─── Отзывы ─────────────────────────────────────────────────────── */
     .review-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
       justify-content: space-between;
+      gap: var(--space-300);
     }
 
     .review-top {
       display: flex;
       flex-direction: column;
-      gap: var(--space-200);
+      gap: var(--space-100);
+    }
+
+    .review-kicker {
+      color: var(--text-muted);
+    }
+
+    .review-quote {
+      font-size: 15px;
+      line-height: 24px;
+      color: var(--text-secondary);
+      border-left: 2px solid var(--border-strong);
+      padding-left: var(--space-200);
+      margin-top: 4px;
     }
 
     .review-footer {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: var(--space-200);
+      gap: var(--space-100);
       flex-wrap: wrap;
     }
 
-    .review-source {
-      color: var(--text-muted);
-    }
-
     .review-thumbs-wrap {
-      margin-top: var(--space-400);
+      margin-top: var(--space-500);
       display: flex;
       flex-direction: column;
       gap: var(--space-200);
     }
 
-    .review-thumbs-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--space-200);
-      flex-wrap: wrap;
-    }
-
     .review-thumbs-grid {
       display: grid;
-      grid-template-columns: repeat(7, minmax(0, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
       gap: var(--space-200);
     }
 
     .thumb-btn {
-      padding: var(--space-50);
-      border-radius: var(--radius-2xl);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-75);
+      padding: 6px;
+      border-radius: var(--radius-md);
       border: 1px solid var(--border);
       background-color: var(--bg-surface);
-      overflow: hidden;
-      transition:
-        border-color var(--duration-ui) var(--ease),
-        transform var(--duration-layout) var(--ease);
+      text-align: left;
+      transition: border-color var(--duration-ui) var(--ease);
     }
 
     .thumb-btn:hover {
       border-color: var(--text-primary);
-      transform: translateY(-2px);
     }
 
     .thumb-btn img {
@@ -1287,29 +1452,37 @@
       aspect-ratio: 4 / 3;
       object-fit: cover;
       object-position: top;
-      border-radius: var(--radius-xl);
+      border-radius: var(--radius-xs);
+      border: 1px solid var(--border);
     }
 
-    @media (max-width: 900px) {
-      .review-thumbs-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-      }
+    .thumb-caption {
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      padding: 0 2px 2px;
     }
 
     @media (max-width: 640px) {
+      .review-card {
+        padding: var(--space-200);
+      }
+
       .review-thumbs-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: var(--space-100);
       }
     }
 
-    /* ─── Lightbox Dialog ────────────────────────────────────────────── */
+    /* ─── Лайтбокс отзывов ───────────────────────────────────────────── */
     dialog.lightbox {
       margin: auto;
       max-width: 680px;
+      max-height: calc(100dvh - 24px);
       width: calc(100% - 32px);
       padding: var(--space-200);
-      border-radius: var(--radius-3xl);
+      border-radius: var(--radius-lg);
       border: 1px solid var(--border);
       background-color: var(--bg-surface);
       color: var(--text-primary);
@@ -1332,11 +1505,23 @@
       gap: var(--space-200);
     }
 
+    .lightbox-title {
+      font-size: 16px;
+      line-height: 22px;
+      font-weight: 600;
+    }
+
+    .lightbox-image-link {
+      display: inline-block;
+      width: fit-content;
+      font-size: 14px;
+    }
+
     .lightbox-img {
       width: 100%;
-      max-height: 70vh;
+      max-height: 68dvh;
       object-fit: contain;
-      border-radius: var(--radius-lg);
+      border-radius: var(--radius-sm);
       border: 1px solid var(--border);
       background-color: var(--bg-page);
     }
@@ -1348,24 +1533,28 @@
       gap: var(--space-100);
     }
 
-    /* ─── FAQ Accordion (B7: transform & opacity only) ───────────────── */
+    .lightbox-controls .btn {
+      min-height: 44px;
+    }
+
+    @media (max-width: 480px) {
+      .lightbox-controls .icon-sm {
+        display: none;
+      }
+
+      .lightbox-img {
+        max-height: 58dvh;
+      }
+    }
+
+    /* ─── FAQ ────────────────────────────────────────────────────────── */
     .faq-list {
-      max-width: 800px;
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-200);
+      max-width: 820px;
+      border-top: 1px solid var(--border-strong);
     }
 
     .faq-item {
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-3xl);
-      padding: var(--space-300);
-      transition: border-color var(--duration-ui) var(--ease);
-    }
-
-    .faq-item:hover {
-      border-color: var(--border-strong);
+      border-bottom: 1px solid var(--border-strong);
     }
 
     .faq-summary {
@@ -1373,7 +1562,12 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: var(--space-200);
+      gap: var(--space-300);
+      padding: 20px 0;
+      font-size: 18px;
+      line-height: 26px;
+      font-weight: 500;
+      color: var(--text-primary);
       cursor: pointer;
     }
 
@@ -1381,64 +1575,69 @@
       display: none;
     }
 
-    .faq-caret {
-      color: var(--text-secondary);
+    .faq-plus {
+      position: relative;
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    .faq-plus::before,
+    .faq-plus::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 14px;
+      height: 1.5px;
+      background-color: var(--text-secondary);
       transition: transform var(--duration-ui) var(--ease);
     }
 
-    .faq-item[open] .faq-caret {
-      transform: rotate(180deg);
+    .faq-plus::after {
+      transform: rotate(90deg);
+    }
+
+    .faq-item[open] .faq-plus::before {
+      transform: rotate(45deg);
+    }
+
+    .faq-item[open] .faq-plus::after {
+      transform: rotate(135deg);
     }
 
     .faq-answer {
-      margin-top: var(--space-200);
-      color: var(--text-secondary);
-      max-width: 680px;
-    }
-
-    .faq-item[open] .faq-answer {
-      animation: faqReveal var(--duration-ui) var(--ease);
-    }
-
-    @keyframes faqReveal {
-      from {
-        opacity: 0;
-        transform: translateY(-4px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      padding-bottom: 22px;
+      max-width: 700px;
     }
 
     @media (max-width: 640px) {
-      .faq-item {
-        padding: var(--space-200);
+      .faq-summary {
+        font-size: 16px;
+        line-height: 24px;
+        padding: 16px 0;
       }
     }
 
-    /* ─── Final CTA & Footer ─────────────────────────────────────────── */
-    .cta-box {
-      background-color: var(--bg-ink);
-      color: var(--text-on-ink);
-      border: 1px solid var(--bg-ink);
-      border-radius: var(--radius-3xl);
-      padding: var(--space-600);
+    /* ─── Финальный CTA и Футер ──────────────────────────────────────── */
+    .cta-section {
+      padding: var(--space-800) 0;
+    }
+
+    .cta-band {
+      border-top: 1px solid var(--border-strong);
+      padding-top: var(--space-500);
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: var(--space-500);
     }
 
     .cta-copy {
-      max-width: 680px;
+      max-width: 620px;
       display: flex;
       flex-direction: column;
-      gap: var(--space-200);
-    }
-
-    .cta-sub {
-      color: var(--text-on-ink-muted);
+      gap: var(--space-100);
     }
 
     .cta-actions {
@@ -1456,22 +1655,26 @@
     }
 
     @media (max-width: 900px) {
-      .cta-box {
+      .cta-band {
         flex-direction: column;
-        align-items: flex-start;
       }
     }
 
     @media (max-width: 640px) {
-      .cta-box {
-        padding: var(--space-400);
+      .cta-section {
+        padding: var(--space-600) 0;
+      }
+
+      .cta-actions,
+      .cta-actions > .btn {
+        width: 100%;
       }
     }
 
     .site-footer {
       background-color: var(--bg-ink);
       color: var(--text-on-ink);
-      padding: var(--space-800) var(--space-0) var(--space-600);
+      padding: var(--space-800) 0 var(--space-600);
     }
 
     .footer-top {
@@ -1484,17 +1687,20 @@
     .footer-brand {
       display: flex;
       flex-direction: column;
-      gap: var(--space-200);
+      gap: var(--space-100);
       max-width: 420px;
     }
 
     .footer-brand-title {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-100);
+      font-family: var(--font-serif);
+      font-size: 22px;
+      line-height: 28px;
+      font-weight: 500;
     }
 
     .footer-desc {
+      font-size: 14px;
+      line-height: 21px;
       color: var(--text-on-ink-muted);
     }
 
@@ -1513,10 +1719,12 @@
     .footer-col-title {
       color: var(--text-on-ink-muted);
       text-transform: uppercase;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
     }
 
     .footer-link {
+      font-size: 14px;
+      line-height: 20px;
       color: var(--text-on-ink);
       width: fit-content;
       transition: opacity var(--duration-ui) var(--ease);
@@ -1528,7 +1736,7 @@
 
     .footer-disclaimer {
       border: 1px solid var(--border-on-ink);
-      border-radius: var(--radius-2xl);
+      border-radius: var(--radius-md);
       padding: var(--space-300);
       background-color: var(--bg-ink-subtle);
       display: flex;
@@ -1538,14 +1746,19 @@
     }
 
     .footer-disclaimer-label {
+      font-size: 13px;
+      font-weight: 600;
       color: var(--text-on-ink);
     }
 
     .footer-disclaimer-text {
+      font-size: 13px;
+      line-height: 20px;
       color: var(--text-on-ink-muted);
     }
 
     .footer-copy {
+      font-size: 13px;
       color: var(--text-on-ink-muted);
     }
 
@@ -1567,91 +1780,72 @@
       }
     }
 
-    /* ─── Scroll Reveal (B7) ─────────────────────────────────────────── */
-    .reveal {
-      opacity: 0;
-      transform: translateY(32px);
-      transition:
-        opacity var(--duration-reveal) var(--ease),
-        transform var(--duration-reveal) var(--ease);
-    }
-
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
       }
 
-      .reveal,
-      .tagline-word,
-      .mobile-menu-item,
       .btn,
-      .card,
-      .thumb-btn,
-      .faq-caret,
+      .nav-link,
       .nav-toggle-line,
-      .preview-box-link,
-      .preview-channel-link,
-      .inline-link {
+      .mobile-menu,
+      .faq-plus::before,
+      .faq-plus::after,
+      .inline-link,
+      .channel-link-card,
+      .thumb-btn {
         transition: none;
-        animation: none;
-      }
-
-      .reveal {
-        opacity: 1;
-        transform: none;
-      }
-
-      .tagline-word {
-        opacity: 1;
       }
     }
   </style>
 </head>
 <body>
-  <a href="#main" class="skip-link button-sm">Перейти к содержимому</a>
+  <a href="#main" class="skip-link">Перейти к содержанию</a>
 
   <header class="site-header">
-    <nav class="nav-bar" aria-label="Основная навигация">
-      <a href="#top" class="nav-brand title-4">
-        <span class="brand-dot" aria-hidden="true"></span>
-        IT Finance
-      </a>
-      <ul class="nav-links">
-        <li><a href="#knowledge-base" class="nav-link title-4" data-nav-target="knowledge-base">База знаний</a></li>
-        <li><a href="#trust" class="nav-link title-4" data-nav-target="trust">Подход</a></li>
-        <li><a href="#boosty" class="nav-link title-4" data-nav-target="boosty">Подписка</a></li>
-        <li><a href="#faq" class="nav-link title-4" data-nav-target="faq">Вопросы</a></li>
-      </ul>
-      <div class="nav-actions">
-        <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="btn btn-primary button-sm">
-          <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="224" y1="32" x2="112" y2="144"></line>
-            <path d="M224 32 152 224l-40-80-80-40Z"></path>
-          </svg>
-          <span class="nav-cta-text">Канал @it_finances</span>
+    <div class="container">
+      <nav class="nav-bar" aria-label="Основная навигация">
+        <a href="#top" class="nav-brand">
+          <span class="nav-brand-name">IT Finance</span>
+          <span class="nav-brand-sep" aria-hidden="true">·</span>
+          <span class="nav-brand-author">Ильяс Саитов</span>
         </a>
-        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню">
-          <span class="nav-toggle-line nav-toggle-line-top" aria-hidden="true"></span>
-          <span class="nav-toggle-line nav-toggle-line-bottom" aria-hidden="true"></span>
-        </button>
-      </div>
-    </nav>
+        <ul class="nav-links">
+          <li><a href="#knowledge-base" class="nav-link" data-nav-target="knowledge-base">База знаний</a></li>
+          <li><a href="#trust" class="nav-link" data-nav-target="trust">Подход</a></li>
+          <li><a href="#boosty" class="nav-link" data-nav-target="boosty">Подписка</a></li>
+          <li><a href="#personal" class="nav-link" data-nav-target="personal">Консультации</a></li>
+          <li><a href="#reviews" class="nav-link" data-nav-target="reviews">Отзывы</a></li>
+          <li><a href="#faq" class="nav-link" data-nav-target="faq">Вопросы</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="224" y1="32" x2="112" y2="144"></line>
+              <path d="M224 32 152 224l-40-80-80-40Z"></path>
+            </svg>
+            <span class="nav-cta-full">Канал @it_finances</span>
+            <span class="nav-cta-short">@it_finances</span>
+          </a>
+          <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню">
+            <span class="nav-toggle-line nav-toggle-line-top" aria-hidden="true"></span>
+            <span class="nav-toggle-line nav-toggle-line-bottom" aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+    </div>
   </header>
 
   <div class="mobile-menu" id="mobileMenu" hidden>
     <ul class="mobile-menu-list">
-      <li class="mobile-menu-item"><a href="#knowledge-base" class="mobile-menu-link title-2">База знаний</a></li>
-      <li class="mobile-menu-item"><a href="#trust" class="mobile-menu-link title-2">Подход и открытые каналы</a></li>
-      <li class="mobile-menu-item"><a href="#boosty" class="mobile-menu-link title-2">Подписка на Boosty</a></li>
-      <li class="mobile-menu-item"><a href="#personal" class="mobile-menu-link title-2">Личный разбор</a></li>
-      <li class="mobile-menu-item"><a href="#faq" class="mobile-menu-link title-2">Частые вопросы</a></li>
-      <li class="mobile-menu-item">
-        <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="btn btn-primary button-md mobile-menu-cta">
+      <li class="mobile-menu-item"><a href="#knowledge-base" class="mobile-menu-link">База знаний</a></li>
+      <li class="mobile-menu-item"><a href="#trust" class="mobile-menu-link">Подход и каналы</a></li>
+      <li class="mobile-menu-item"><a href="#boosty" class="mobile-menu-link">Подписка на Boosty</a></li>
+      <li class="mobile-menu-item"><a href="#personal" class="mobile-menu-link">Персональная консультация</a></li>
+      <li class="mobile-menu-item"><a href="#reviews" class="mobile-menu-link">Отзывы</a></li>
+      <li class="mobile-menu-item"><a href="#faq" class="mobile-menu-link">Частые вопросы</a></li>
+      <li class="mobile-menu-item mobile-menu-item-cta">
+        <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-md mobile-menu-cta">
           Подписаться на @it_finances
         </a>
       </li>
@@ -1659,405 +1853,367 @@
   </div>
 
   <main id="main">
-    <!-- ─── 1. HERO ────────────────────────────────────────────────── -->
     <section id="top" class="hero">
       <div class="container">
         <div class="hero-grid">
           <div class="hero-copy">
             <div class="hero-author">
-              <img src="img/avatar.jpg" alt="Ильяс Саитов" width="48" height="48" class="hero-author-avatar" />
+              <img src="img/avatar.jpg" alt="Ильяс Саитов" width="44" height="44" class="hero-author-avatar" />
               <div class="hero-author-meta">
-                <span class="body-4">Ильяс Саитов</span>
-                <span class="caption-3 hero-author-tag">IT Finance · @it_finances</span>
+                <span class="hero-author-name">Ильяс Саитов</span>
+                <span class="hero-author-role">Бэкендер · 20 лет в инвестициях</span>
               </div>
             </div>
-            <h1 class="heading-1 hero-title">
+            <h1 class="hero-title">
               Личные финансы<br />для <span class="nowrap">IT&nbsp;специалистов</span><br />(и&nbsp;всех остальных)
             </h1>
             <div class="hero-lead">
-              <p class="title-2 hero-subtitle">
-                Я программист, бэкендер. 20 лет в инвестициях и много лет не завишу от найма. В канале @it_finances разбираю рынки, налоги и ИП, а всю систему собираю в постоянно обновляемой базе знаний на Boosty.
+              <p class="lead-text">
+                Я программист, бэкендер. 20 лет в инвестициях и много лет не завишу от найма. В канале @it_finances разбираю вместе с вами все вопросы, касающиеся личных финансов и приумножения капитала, а всю систему собираю в обновляемой базе знаний.
               </p>
-              <p class="title-2 hero-subtitle">
+              <p class="lead-text">
                 Моя специализация&nbsp;— «Чёрные лебеди». Я прошёл множество кризисов и заработал на большинстве из&nbsp;них. Это ключевой навык для построения долгосрочного капитала, буду рад помочь в&nbsp;его&nbsp;освоении.
               </p>
             </div>
             <div class="hero-cta-wrap">
-              <div class="hero-cta-buttons">
-                <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="btn btn-primary button-lg">
+              <div class="hero-actions">
+                <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
                   <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <line x1="224" y1="32" x2="112" y2="144"></line>
                     <path d="M224 32 152 224l-40-80-80-40Z"></path>
                   </svg>
                   Подписаться на @it_finances
                 </a>
-                <a href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer" class="btn btn-telegram button-md">
-                  <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <line x1="224" y1="32" x2="112" y2="144"></line>
-                    <path d="M224 32 152 224l-40-80-80-40Z"></path>
-                  </svg>
-                  Написать мне напрямую
+                <a href="#knowledge-base" class="btn btn-secondary btn-lg">
+                  Смотреть базу знаний ↓
                 </a>
               </div>
-              <p class="caption-2 hero-proof">
-                Кризисы 1998, 2008, 2014, 2020, 2022 и 2026 · <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="inline-link">база знаний на Boosty</a> от 600 ₽ · <a href="https://www.youtube.com/@it_finance" target="_blank" rel="noopener noreferrer" class="inline-link">видео на YouTube</a>
+              <p class="hero-direct-note">
+                Нужна персональная консультация? <a href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer" class="inline-link">Написать напрямую в Telegram</a>
               </p>
             </div>
           </div>
 
-          <aside class="preview-card" aria-label="Обзор базы знаний и открытых каналов">
-            <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="preview-box preview-box-link">
-              <div class="preview-head">
-                <div class="preview-channel">
-                  <div class="preview-avatar title-3" aria-hidden="true">И</div>
-                  <div>
-                    <div class="body-1">База знаний на Boosty</div>
-                    <div class="caption-2 preview-meta preview-meta-link">
-                      <span>boosty.to/itfinance</span>
-                      <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <line x1="64" y1="192" x2="192" y2="64"></line>
-                        <polyline points="88 64 192 64 192 168"></polyline>
-                      </svg>
+          <aside class="hero-aside" aria-label="Опыт и форматы">
+            <div>
+              <div class="mono-label hero-aside-label">Пройденные кризисы</div>
+              <div class="crisis-grid" aria-label="Годы кризисов: 1998, 2008, 2014, 2020, 2022, 2026">
+                <button type="button" class="crisis-year" title="Дефолт в России" aria-label="1998 — Дефолт в России" aria-controls="crisis-detail" aria-pressed="false"
+                        data-first="Государство заморозило выплаты по ГКО." data-second="Рубль резко подешевел.">1998</button>
+                <button type="button" class="crisis-year" title="Мировой финансовый кризис" aria-label="2008 — Мировой финансовый кризис" aria-controls="crisis-detail" aria-pressed="false"
+                        data-first="Кредитный кризис в США затронул весь мир." data-second="Российские акции резко упали.">2008</button>
+                <button type="button" class="crisis-year" title="Валютный кризис в России" aria-label="2014 — Валютный кризис в России" aria-controls="crisis-detail" aria-pressed="false"
+                        data-first="Нефть подешевела, рубль упал." data-second="ЦБ поднял ключевую ставку до 17%.">2014</button>
+                <button type="button" class="crisis-year" title="Пандемия COVID-19" aria-label="2020 — Пандемия COVID-19" aria-controls="crisis-detail" aria-pressed="false"
+                        data-first="Локдауны обрушили спрос на нефть." data-second="Весной акции по всему миру подешевели.">2020</button>
+                <button type="button" class="crisis-year" title="Обвал российского рынка" aria-label="2022 — Обвал российского рынка" aria-controls="crisis-detail" aria-pressed="false"
+                        data-first="В феврале российские акции обвалились." data-second="Мосбиржа на несколько недель остановила торги акциями.">2022</button>
+                <button type="button" class="crisis-year crisis-year-current" title="Падение российских акций" aria-label="2026 — Падение российских акций" aria-controls="crisis-detail" aria-pressed="false"
+                        data-first="Индекс Мосбиржи снижался шесть месяцев подряд." data-second="С марта по август он потерял 22,16%.">2026</button>
+              </div>
+              <p id="crisis-detail" class="hero-aside-fact" aria-live="polite"></p>
+              <p class="hero-aside-fact">
+                Только собственный опыт и капитал.
+              </p>
+            </div>
+
+            <ul class="hero-nav-list">
+              <li class="hero-nav-item">
+                <a href="#open-channels" class="hero-nav-link">
+                  <div class="hero-nav-main">
+                    <span class="mono-label hero-nav-num">01</span>
+                    <div>
+                      <div class="hero-nav-title">Открытые материалы</div>
+                      <div class="hero-nav-desc">Telegram @it_finances и YouTube @it_finance</div>
                     </div>
                   </div>
-                </div>
-                <span class="preview-badge caption-3">Живой проект</span>
-              </div>
-              <p class="body-6 preview-meta">
-                Не очередной учебный курс, а обновляемая цепочка гайдов: от устройства денег до акций, облигаций, недвижимости и защиты капитала в кризисы.
-              </p>
-              <ul class="preview-topics">
-                <li class="topic-tag caption-1">6 разделов</li>
-                <li class="topic-tag caption-1">Тексты и видео</li>
-                <li class="topic-tag caption-1">От 600 ₽ в месяц</li>
-              </ul>
-            </a>
-
-            <div class="preview-box">
-              <div class="title-4">Бесплатные разборы</div>
-              <ul class="preview-channels-list">
-                <li>
-                  <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="preview-channel-link body-6">
-                    <span class="preview-channel-body">
-                      <svg class="icon-sm preview-channel-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <line x1="224" y1="32" x2="112" y2="144"></line>
-                        <path d="M224 32 152 224l-40-80-80-40Z"></path>
-                      </svg>
-                      <span>Telegram @it_finances: посты о налогах, ключевой ставке, ИП и рубрика «Спроси меня»</span>
-                    </span>
-                    <svg class="icon-sm preview-channel-arrow" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <line x1="64" y1="192" x2="192" y2="64"></line>
-                      <polyline points="88 64 192 64 192 168"></polyline>
-                    </svg>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://www.youtube.com/@it_finance" target="_blank" rel="noopener noreferrer" class="preview-channel-link body-6">
-                    <span class="preview-channel-body">
-                      <svg class="icon-sm preview-channel-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <circle cx="128" cy="128" r="96"></circle>
-                        <polygon points="160 128 112 96 112 160 160 128"></polygon>
-                      </svg>
-                      <span>YouTube @it_finance: открытые видеогайды и разборы вопросов подписчиков</span>
-                    </span>
-                    <svg class="icon-sm preview-channel-arrow" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <line x1="64" y1="192" x2="192" y2="64"></line>
-                      <polyline points="88 64 192 64 192 168"></polyline>
-                    </svg>
-                  </a>
-                </li>
-              </ul>
-            </div>
+                  <span class="hero-nav-meta">Бесплатно →</span>
+                </a>
+              </li>
+              <li class="hero-nav-item">
+                <a href="#boosty" class="hero-nav-link">
+                  <div class="hero-nav-main">
+                    <span class="mono-label hero-nav-num">02</span>
+                    <div>
+                      <div class="hero-nav-title">База знаний на Boosty</div>
+                      <div class="hero-nav-desc">6 разделов, тексты и видеогайды</div>
+                    </div>
+                  </div>
+                  <span class="hero-nav-meta tabular">от 600 ₽/мес →</span>
+                </a>
+              </li>
+              <li class="hero-nav-item">
+                <a href="#personal" class="hero-nav-link">
+                  <div class="hero-nav-main">
+                    <span class="mono-label hero-nav-num">03</span>
+                    <div>
+                      <div class="hero-nav-title">Персональная консультация</div>
+                      <div class="hero-nav-desc">Портфель, жильё, налоги и переход на ИП</div>
+                    </div>
+                  </div>
+                  <span class="hero-nav-meta tabular">от 5 000 ₽ →</span>
+                </a>
+              </li>
+            </ul>
           </aside>
         </div>
       </div>
     </section>
 
-    <!-- ─── 2. SITUATIONS ──────────────────────────────────────────── -->
     <section id="situations" class="section section-subtle">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="caption-3 section-kicker">Кому подойдёт</span>
-          <h2 class="heading-3">С какими задачами приходят в IT Finance</h2>
-          <p class="title-2 section-lead">
+        <div class="section-header">
+          <h2 class="section-title">С какими вопросами ко мне приходят</h2>
+          <p class="lead-text">
             Обеспечу комфортный старт, если только погружаешься в финансы, или помогу защитить уже накопленный капитал.
           </p>
         </div>
 
-        <div class="grid-2">
-          <article class="card reveal">
-            <span class="card-index caption-3">01</span>
-            <h3 class="heading-6">Только начинаешь наводить порядок</h3>
-            <ul class="card-list">
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Доход в IT вырос, а к концу месяца на счёте пусто</span>
-              </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Пробовал покупать акции или торговать криптой без результата</span>
-              </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Хочешь собрать подушку безопасности и начать без ошибок новичков</span>
-              </li>
+        <div class="editorial-grid">
+          <article class="editorial-item">
+            <span class="mono-label editorial-num">01</span>
+            <h3 class="sub-title">Только начинаешь наводить порядок</h3>
+            <ul class="dash-list">
+              <li class="dash-item">Доход в IT вырос, а к концу месяца на счёте пусто</li>
+              <li class="dash-item">Уже пробовал покупать акции или торговать криптой, но результат тебя не устроил</li>
+              <li class="dash-item">Хочешь собрать подушку безопасности и понять, с чего начать инвестировать</li>
             </ul>
           </article>
 
-          <article class="card reveal">
-            <span class="card-index caption-3">02</span>
-            <h3 class="heading-6">Капитал уже есть, нужна защита и система</h3>
-            <ul class="card-list">
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Кэш, валюта и вклады теряют покупательную силу из года в год</span>
-              </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Нужно разобраться в акциях, облигациях, индексах, налогах и ИИС</span>
-              </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Важно защитить портфель и цепочки владения от «Чёрных лебедей»</span>
-              </li>
+          <article class="editorial-item">
+            <span class="mono-label editorial-num">02</span>
+            <h3 class="sub-title">Капитал уже есть, нужна защита и система</h3>
+            <ul class="dash-list">
+              <li class="dash-item">Кэш, валюту и вклады пожирает инфляция</li>
+              <li class="dash-item">Нужно разобраться в акциях, облигациях, индексах, налогах и ИИС</li>
+              <li class="dash-item">Важно защитить портфель и цепочки владения от «Чёрных лебедей»</li>
             </ul>
           </article>
 
-          <article class="card reveal">
-            <span class="card-index caption-3">03</span>
-            <h3 class="heading-6">Крупное решение на горизонте</h3>
-            <ul class="card-list">
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Покупка квартиры или дома, ипотека, наследство, брак, развод, дети</span>
-              </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Хочешь трезво оценить циклы недвижимости и ловушки ипотеки</span>
-              </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Нужно второе мнение и спокойный расчёт цифр до сделки</span>
-              </li>
+          <article class="editorial-item">
+            <span class="mono-label editorial-num">03</span>
+            <h3 class="sub-title">Крупное решение на горизонте</h3>
+            <ul class="dash-list">
+              <li class="dash-item">Покупка квартиры или дома, ипотека, наследство, брак, развод, дети</li>
+              <li class="dash-item">Хочешь предметно оценить риски и плюсы ипотеки лично для тебя</li>
+              <li class="dash-item">Нужно второе мнение и спокойный расчёт цифр до сделки</li>
             </ul>
           </article>
 
-          <article class="card card-featured reveal">
-            <span class="card-index caption-3">04</span>
-            <h3 class="heading-6">Рост дохода или переход на ИП</h3>
-            <ul class="card-list">
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Переход на работу через ИП и вторая работа без путаницы</span>
-              </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Банки, бухгалтерия и налоги без лишних переплат</span>
-              </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Снижение риска банковских блокировок и типовых ошибок</span>
-              </li>
+          <article class="editorial-item">
+            <span class="mono-label editorial-num">04</span>
+            <h3 class="sub-title">Рост дохода или переход на ИП</h3>
+            <ul class="dash-list">
+              <li class="dash-item">Переход на работу через ИП и вторая работа</li>
+              <li class="dash-item">Банки, бухгалтерию и налоги оптимизируем на чилле</li>
+              <li class="dash-item">Снижение риска банковских блокировок и типовых ошибок</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ─── 3. CORE PRODUCT: KNOWLEDGE BASE MAP ────────────────────── -->
     <section id="knowledge-base" class="section">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="caption-3 section-kicker">Основной продукт · Boosty</span>
-          <h2 class="heading-3">Не учебный курс, а постоянно обновляемая база знаний</h2>
-          <p class="title-2 section-lead">
-            Цепочка предметных текстовых и видеогайдов: от базовых правил обращения с деньгами до сложных инструментов и работы с кризисами. База регулярно растёт за счёт новых разборов.
+        <div class="section-header">
+          <h2 class="section-title">Не учебный курс, а постоянно обновляемая база знаний</h2>
+          <p class="lead-text">
+            Цепочка предметных текстовых и видеогайдов на Boosty: от базовых правил обращения с деньгами до сложных инструментов и работы с кризисами. База регулярно растёт за счёт новых разборов.
           </p>
         </div>
 
-        <div class="grid-2">
-          <article class="card reveal">
-            <div class="card-head-row">
-              <span class="card-index caption-3">Раздел 01</span>
-              <span class="card-badge-accent caption-3">С уровня 600 ₽</span>
+        <div class="tier-controls">
+          <div class="tier-filter" role="group" aria-label="Фильтр по уровню подписки">
+            <button type="button" class="tier-btn" data-tier-filter="free" aria-pressed="true">Открыто бесплатно</button>
+            <button type="button" class="tier-btn" data-tier-filter="600" aria-pressed="false">Открыто за 600 ₽</button>
+            <button type="button" class="tier-btn" data-tier-filter="1600" aria-pressed="false">Полная база · 1 600 ₽</button>
+          </div>
+          <p class="tier-summary" id="tierSummary" aria-live="polite">
+            Бесплатные материалы доступны на Boosty и YouTube.
+          </p>
+        </div>
+
+        <div class="roadmap-list" id="roadmapList" data-active-filter="free">
+          <article class="roadmap-row" data-row-tier="free">
+            <div class="roadmap-head">
+              <div class="roadmap-meta">
+                <span class="mono-label roadmap-num">Раздел 01</span>
+                <span class="mono-label roadmap-access">Бесплатно</span>
+              </div>
+              <h3 class="sub-title">Базовая база</h3>
             </div>
-            <h3 class="heading-6">Базовая база</h3>
-            <ul class="card-list">
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Что такое деньги и почему их должно быть больше</span>
+            <ul class="roadmap-topics">
+              <li class="roadmap-topic" data-tier="free">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/96f894ff-822b-415e-8776-cee11fbadd00" target="_blank" rel="noopener noreferrer">Деньги 101. Что такое деньги и почему их должно быть больше</a>
               </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Почему у тебя не будет пенсии (бонусный разбор)</span>
+              <li class="roadmap-topic" data-tier="free">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/3e37a8fa-8830-41df-93ca-f40775d33618" target="_blank" rel="noopener noreferrer">Деньги 102. Бонус-трек: почему у вас не будет пенсии</a>
               </li>
             </ul>
           </article>
 
-          <article class="card reveal">
-            <div class="card-head-row">
-              <span class="card-index caption-3">Раздел 02</span>
-              <span class="card-badge-accent caption-3">С уровня 600 ₽</span>
+          <article class="roadmap-row" data-row-tier="600">
+            <div class="roadmap-head">
+              <div class="roadmap-meta">
+                <span class="mono-label roadmap-num">Раздел 02</span>
+                <span class="mono-label roadmap-access">С уровня 600 ₽</span>
+              </div>
+              <h3 class="sub-title">Три кита финансовых целей</h3>
             </div>
-            <h3 class="heading-6">Три кита финансовых целей</h3>
-            <ul class="card-list">
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Кит №1: зарабатывать больше и надёжнее</span>
+            <ul class="roadmap-topics">
+              <li class="roadmap-topic" data-tier="600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/f8aae5dd-0ce7-48ff-a95b-0a3508c875e7" target="_blank" rel="noopener noreferrer">Деньги 201. Кит №1. Зарабатывать больше и надёжнее. Пошаговый гайд</a>
               </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Гайд по многоработничеству и почему это не ужасно</span>
+              <li class="roadmap-topic" data-tier="600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/ad4a1646-1a5b-405e-a1fd-5818187a70a2" target="_blank" rel="noopener noreferrer">Деньги 202. Бонус-трек к Киту №1: гайд по многоработничеству и почему это не ужасно</a>
               </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Кит №2: тратить разумнее и не голодать</span>
+              <li class="roadmap-topic" data-tier="600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/02c7c149-5833-4294-b0f5-26121086935c" target="_blank" rel="noopener noreferrer">Деньги 203. Кит №2. Тратить разумнее и не голодать. Полный гайд по потреблению</a>
               </li>
             </ul>
           </article>
 
-          <article class="card reveal">
-            <div class="card-head-row">
-              <span class="card-index caption-3">Раздел 03</span>
-              <span class="card-badge-accent caption-3">Уровень 1 600 ₽</span>
+          <article class="roadmap-row" data-row-tier="1600">
+            <div class="roadmap-head">
+              <div class="roadmap-meta">
+                <span class="mono-label roadmap-num">Раздел 03</span>
+                <span class="mono-label roadmap-access">Уровень 1 600 ₽</span>
+              </div>
+              <h3 class="sub-title">Сберечь и приумножить накопленное</h3>
             </div>
-            <h3 class="heading-6">Сберечь и приумножить накопленное</h3>
-            <ul class="card-list">
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Как мы владеем имуществом и нерыночные риски (гайд по скаму)</span>
+            <ul class="roadmap-topics">
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/d47ee87c-01de-41dd-9a5d-712d2d2f9732" target="_blank" rel="noopener noreferrer">Деньги 301. Важное предисловие к Киту №3: как мы на самом деле владеем имуществом</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
               </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Инфляция, таблетка от жадности и политика ЦБ с ключевой ставкой</span>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/2e74dc7c-c960-4564-9111-374f17e7f12e" target="_blank" rel="noopener noreferrer">Деньги 302. Полный гайд по скаму. Нерыночные риски вашего капитала</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
               </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Полные гайды по вкладам, накопительным счетам и валюте</span>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/0a7682a1-b5c8-463c-a362-cfe56df9c7f8" target="_blank" rel="noopener noreferrer">Деньги 303. Полный гайд по инфляции. Самый упорный враг капитала</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
+              </li>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/4bed682e-4d76-45cf-8ec3-d76708929d88" target="_blank" rel="noopener noreferrer">Деньги 304. Таблетка от жадности. Чего реально ожидать от инвестиций</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
+              </li>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/9abff5d7-b575-426c-aab9-2e378cbcebea" target="_blank" rel="noopener noreferrer">Деньги 305. Полный гайд по Набиуллиной. Денежно-кредитная политика</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
+              </li>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/1bf4c2d2-7f03-4a79-a67d-1b21f2a66472" target="_blank" rel="noopener noreferrer">Деньги 306. Полный гайд по банковским вкладам (и накопительным счетам)</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
+              </li>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/27290ff5-e985-4756-ab71-faa3a5b4ea7f" target="_blank" rel="noopener noreferrer">Деньги 307. Полный гайд по иностранной валюте</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
               </li>
             </ul>
           </article>
 
-          <article class="card reveal">
-            <div class="card-head-row">
-              <span class="card-index caption-3">Раздел 04</span>
-              <span class="card-badge-accent caption-3">Теория с 600 ₽</span>
+          <article class="roadmap-row" data-row-tier="mixed">
+            <div class="roadmap-head">
+              <div class="roadmap-meta">
+                <span class="mono-label roadmap-num">Раздел 04</span>
+                <span class="mono-label roadmap-access">Теория с 600 ₽</span>
+              </div>
+              <h3 class="sub-title">Фондовый рынок</h3>
             </div>
-            <h3 class="heading-6">Фондовый рынок</h3>
-            <ul class="card-list">
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Акции и облигации: теория доступна с 600 ₽, практика на 1 600 ₽</span>
+            <ul class="roadmap-topics">
+              <li class="roadmap-topic" data-tier="free">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/b32b1493-32b6-4e75-be03-705e660a6e57" target="_blank" rel="noopener noreferrer">Как работает сальдирование доходов и убытков</a>
               </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Выбор брокера, дивиденды и индексное инвестирование</span>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/aea263e7-1fdd-4606-93cd-25a47b47c4d0" target="_blank" rel="noopener noreferrer">Деньги 401. Как выбрать брокера и не облажаться</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
               </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Пополняется: полный гайд по ИИС и налогам инвестора</span>
+              <li class="roadmap-topic" data-tier="600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/4d28caf8-1d8e-4057-8f06-3b0d57f98099" target="_blank" rel="noopener noreferrer">Деньги 402.1 Полный гайд по акциям (теория)</a>
+              </li>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/6dac7e25-a156-4932-a7b4-f0a17265992d" target="_blank" rel="noopener noreferrer">Деньги 402.2 Полный гайд по акциям (практика)</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
+              </li>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/a6a071e4-005f-4f9c-849f-ab8f7c534295" target="_blank" rel="noopener noreferrer">Деньги 403. Гайд по дивидендам и как их правильно считать</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
+              </li>
+              <li class="roadmap-topic" data-tier="600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/3b975a8a-113d-4086-a329-ffb4766a1d7a" target="_blank" rel="noopener noreferrer">Деньги 404.1 Полный гайд по облигациям. Теория</a>
+              </li>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/0a4485b1-7b2d-46b8-a35e-3b035f9f637e" target="_blank" rel="noopener noreferrer">Деньги 404.2 Полный гайд по облигациям. Практика</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
+              </li>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/7b6a109e-ba73-4034-b5a1-eb5111b1d2f7" target="_blank" rel="noopener noreferrer">Деньги 405. Бонус-трек. Мини-гайд по индексному инвестированию</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
+              </li>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/f3e96f4a-5067-48bd-a794-feaa0d535b8f" target="_blank" rel="noopener noreferrer">Деньги 406. Полный гайд по ИИС</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
               </li>
             </ul>
           </article>
 
-          <article class="card reveal">
-            <div class="card-head-row">
-              <span class="card-index caption-3">Раздел 05</span>
-              <span class="card-badge-accent caption-3">Золото с 600 ₽</span>
+          <article class="roadmap-row" data-row-tier="mixed">
+            <div class="roadmap-head">
+              <div class="roadmap-meta">
+                <span class="mono-label roadmap-num">Раздел 05</span>
+                <span class="mono-label roadmap-access">Золото с 600 ₽</span>
+              </div>
+              <h3 class="sub-title">За пределами биржи</h3>
             </div>
-            <h3 class="heading-6">За пределами биржи</h3>
-            <ul class="card-list">
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Полный гайд по золоту (доступен уже с уровня 600 ₽)</span>
+            <ul class="roadmap-topics">
+              <li class="roadmap-topic" data-tier="free"><a class="inline-link" href="https://boosty.to/itfinance/posts/6ce0e443-9dfc-45cc-bda9-310efe34932a" target="_blank" rel="noopener noreferrer">Деньги 501.1. Гайд по недвижимости. Что двигает цены на самом деле</a></li>
+              <li class="roadmap-topic" data-tier="600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/8db017ff-5394-4e20-80b7-b82cf52bde2d" target="_blank" rel="noopener noreferrer">Деньги 502. Полный гайд по золоту</a>
+                <span class="topic-tier-badge">600 ₽</span>
               </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Большой цикл о недвижимости: первая часть открыта всем</span>
+              <li class="roadmap-topic" data-tier="600" data-tier-split="true">
+                <span class="property-guides-basic">2 из 4 гайдов по недвижимости</span>
+                <span class="property-guides-full">Все 4 гайда по недвижимости</span>
               </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
+              <li class="roadmap-topic" data-tier="600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/6ce0e443-9dfc-45cc-bda9-310efe34932a" target="_blank" rel="noopener noreferrer">Деньги 501.1. Гайд по недвижимости. Что двигает цены на самом деле</a>
+              </li>
+              <li class="roadmap-topic" data-tier="600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/56b8a7b2-c8cf-4ab2-ae63-01dd3473faa1" target="_blank" rel="noopener noreferrer">Деньги 501.2. Гайд по недвижимости. Как выбрать квартиру или дом</a>
+              </li>
+              <li class="roadmap-topic" data-tier="1600">
+                <a class="inline-link" href="https://boosty.to/itfinance/posts/acbe563b-0669-4619-a2a7-1bd114f9e40b" target="_blank" rel="noopener noreferrer">Деньги 501.3. Гайд по недвижимости. Циклы. Котлованы. Отделка. Агенты</a>
+                <span class="topic-tier-badge">1 600 ₽</span>
+              </li>
+              <li class="roadmap-topic" data-tier="1600">
                 <span>Пополняется: криптовалюты и автомобили для инвестора</span>
+                <span class="topic-tier-badge">1 600 ₽</span>
               </li>
             </ul>
           </article>
 
-          <article class="card reveal">
-            <div class="card-head-row">
-              <span class="card-index caption-3">Раздел 06</span>
-              <span class="card-badge-accent caption-3">С уровня 600 ₽</span>
+          <article class="roadmap-row" data-row-tier="mixed">
+            <div class="roadmap-head">
+              <div class="roadmap-meta">
+                <span class="mono-label roadmap-num">Раздел 06</span>
+                <span class="mono-label roadmap-access">С уровня 600 ₽</span>
+              </div>
+              <h3 class="sub-title">Чёрные лебеди и практика</h3>
             </div>
-            <h3 class="heading-6">Чёрные лебеди и практика</h3>
-            <ul class="card-list">
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Гайд по кризисам: ч.1 открыта всем, ч.2 (с 2020 по 2026) на Boosty</span>
+            <ul class="roadmap-topics">
+              <li class="roadmap-topic" data-tier="free"><a class="inline-link" href="https://boosty.to/itfinance/posts/a2147993-29ce-4350-ba86-8b00f03c7c89" target="_blank" rel="noopener noreferrer">Гайд по кризисам · часть 1 (1991–2014)</a></li>
+              <li class="roadmap-topic" data-tier="600">
+                <span>Полный гайд по кризисам в двух частях, с 1991 по 2026 годы<br><a class="inline-link" href="https://boosty.to/itfinance/posts/a2147993-29ce-4350-ba86-8b00f03c7c89" target="_blank" rel="noopener noreferrer">Часть 1 · 1991–2014</a> · <a class="inline-link" href="https://boosty.to/itfinance/posts/4cdd3134-96a6-41d4-a019-01852e336bd6" target="_blank" rel="noopener noreferrer">Часть 2 · 2020–2026</a></span>
+                <span class="topic-tier-badge">600 ₽</span>
               </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
-                <span>Записи публичных консультаций и разборов реальных кейсов</span>
+              <li class="roadmap-topic" data-tier="600">
+                <span><a class="inline-link" href="https://boosty.to/itfinance?postsTagsIds=21917728" target="_blank" rel="noopener noreferrer">Записи публичных консультаций и разборов реальных кейсов</a></span>
+                <span class="topic-tier-badge">600 ₽</span>
               </li>
-              <li class="card-list-item body-6">
-                <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="40 144 96 200 224 72"></polyline>
-                </svg>
+              <li class="roadmap-topic" data-tier="1600">
                 <span>Пополняется: просадки, работа с новостями, доли активов и FIRE</span>
+                <span class="topic-tier-badge">1 600 ₽</span>
               </li>
             </ul>
           </article>
@@ -2065,214 +2221,173 @@
       </div>
     </section>
 
-    <!-- ─── 4. TRUST & OPEN FREE CHANNELS ──────────────────────────── -->
     <section id="trust" class="section section-subtle">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="caption-3 section-kicker">Подход</span>
-          <h2 class="heading-3">Почему этому подходу можно доверять</h2>
-          <p class="title-2 section-lead">
-            Не финансист и не банкир. Делюсь тем, через что прошёл сам своим капиталом без рекламы и комиссий.
+        <div class="section-header">
+          <h2 class="section-title">Почему этому подходу можно доверять</h2>
+          <p class="lead-text">
+            Не финансист и не банкир. Делюсь тем, через что прошёл сам своим капиталом и прочувствовал на своей шкуре.
           </p>
         </div>
 
-        <div class="grid-2">
-          <article class="card reveal">
-            <div class="card-icon-box" aria-hidden="true">
-              <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="224 208 32 208 32 48"></polyline>
-                <polyline points="200 72 128 144 96 112 32 176"></polyline>
-                <polyline points="200 112 200 72 160 72"></polyline>
-              </svg>
-            </div>
-            <h3 class="heading-6">Программист, а не продавец финпродуктов</h3>
-            <p class="body-3 section-lead">
+        <div class="editorial-grid">
+          <article class="editorial-item">
+            <span class="mono-label editorial-num">01</span>
+            <h3 class="sub-title">Программист, а не продавец финпродуктов</h3>
+            <p class="body-text">
               Я бэкендер. Не читал про кризисы в учебниках, а переносил через них свой капитал: 1998, 2008, 2014, 2020, 2022 и 2026 годы.
             </p>
           </article>
 
-          <article class="card reveal">
-            <div class="card-icon-box" aria-hidden="true">
-              <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="128" y1="40" x2="128" y2="216"></line>
-                <line x1="104" y1="216" x2="152" y2="216"></line>
-                <line x1="56" y1="88" x2="200" y2="56"></line>
-                <path d="M24 168c0 17.67 17.91 24 32 24s32-6.33 32-24L56 88Z"></path>
-                <path d="M168 136c0 17.67 17.91 24 32 24s32-6.33 32-24L200 56Z"></path>
-              </svg>
-            </div>
-            <h3 class="heading-6">Ноль рекламы и комиссий со сделок</h3>
-            <p class="body-3 section-lead">
+          <article class="editorial-item">
+            <span class="mono-label editorial-num">02</span>
+            <h3 class="sub-title">Ноль рекламы и комиссий со сделок</h3>
+            <p class="body-text">
               Не беру денег у брокеров, банков и управляющих компаний. Мой доход не зависит от того, что ты купишь, поэтому свободно говорю всё, что знаю.
             </p>
           </article>
 
-          <article class="card reveal">
-            <div class="card-icon-box" aria-hidden="true">
-              <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="128" cy="128" r="96"></circle>
-                <polygon points="172 84 148 148 84 172 108 108 172 84"></polygon>
-              </svg>
-            </div>
-            <h3 class="heading-6">Личный опыт без нравоучений</h3>
-            <p class="body-3 section-lead">
+          <article class="editorial-item">
+            <span class="mono-label editorial-num">03</span>
+            <h3 class="sub-title">Только личный опыт</h3>
+            <p class="body-text">
               Много лет не завишу от наёмной работы, но попадал под сокращения, хорошо зарабатывал и ощутимо терял. Показываю цифры и механику.
             </p>
           </article>
 
-          <article class="card reveal">
-            <div class="card-icon-box" aria-hidden="true">
-              <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M128 88a32 32 0 0 1 32-32h64a8 8 0 0 1 8 8v128a8 8 0 0 1-8 8h-64a32 32 0 0 0-32 32"></path>
-                <path d="M128 88a32 32 0 0 0-32-32H32a8 8 0 0 0-8 8v128a8 8 0 0 0 8 8h64a32 32 0 0 1 32 32"></path>
-                <line x1="160" y1="96" x2="200" y2="96"></line>
-                <line x1="160" y1="128" x2="200" y2="128"></line>
-                <line x1="160" y1="160" x2="200" y2="160"></line>
-              </svg>
-            </div>
-            <h3 class="heading-6">Живое общение и реальные вопросы</h3>
-            <p class="body-3 section-lead">
+          <article class="editorial-item">
+            <span class="mono-label editorial-num">04</span>
+            <h3 class="sub-title">Живое общение и реальные вопросы</h3>
+            <p class="body-text">
               Постоянно разбираю тревоги и сомнения читателей лично, веду открытую рубрику «Спроси меня» и обновляю базу под актуальные события.
             </p>
           </article>
         </div>
 
-        <div class="open-channels-wrap">
-          <div class="open-channels-head reveal">
-            <h3 class="heading-5">Посмотри формат бесплатно до подписки</h3>
-            <p class="body-3 section-lead">
+        <div id="open-channels" class="open-channels-wrap">
+          <div class="open-channels-head">
+            <h3 class="sub-title">Посмотри формат бесплатно до подписки</h3>
+            <p class="body-text">
               Познакомься с подачей в открытых каналах и только потом решай, нужна ли тебе подписка на Boosty.
             </p>
           </div>
 
           <div class="grid-2">
-            <article class="card channel-card reveal">
-              <div class="channel-card-top">
-                <div class="channel-card-head">
-                  <img src="img/avatar.jpg" alt="Аватар канала @it_finances" width="40" height="40" class="channel-avatar" loading="lazy" />
+            <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="channel-link-card">
+              <div class="channel-card-head">
+                <div class="channel-card-title-row">
+                  <img src="img/avatar.jpg" alt="Аватар канала @it_finances" width="36" height="36" class="channel-avatar" loading="lazy" />
                   <div>
-                    <h4 class="heading-6">Канал в Telegram</h4>
-                    <span class="caption-2 review-source">@it_finances</span>
+                    <div class="sub-title">Канал в Telegram</div>
+                    <span class="mono-label channel-handle">@it_finances</span>
                   </div>
                 </div>
-                <p class="body-6 section-lead">
-                  Регулярные заметки про личные финансы, налоги на вклады, политику ЦБ, работу по ИП и ответы на вопросы читателей в рубрике «Спроси меня».
-                </p>
               </div>
-              <div>
-                <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="btn btn-secondary button-sm">
-                  Открыть Telegram
-                  <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <line x1="64" y1="192" x2="192" y2="64"></line>
-                    <polyline points="88 64 192 64 192 168"></polyline>
-                  </svg>
-                </a>
-              </div>
-            </article>
+              <p class="body-sm">
+                Регулярные заметки про личные финансы, налоги на вклады, политику ЦБ, работу по ИП и ответы на вопросы читателей в рубрике «Спроси меня».
+              </p>
+              <span class="channel-cta-row">
+                Открыть Telegram
+                <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="64" y1="192" x2="192" y2="64"></line>
+                  <polyline points="88 64 192 64 192 168"></polyline>
+                </svg>
+              </span>
+            </a>
 
-            <article class="card channel-card reveal">
-              <div class="channel-card-top">
-                <div class="channel-card-head">
-                  <div class="card-icon-box" aria-hidden="true">
-                    <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-                      <circle cx="128" cy="128" r="96"></circle>
-                      <polygon points="160 128 112 96 112 160 160 128"></polygon>
-                    </svg>
-                  </div>
+            <a href="https://www.youtube.com/@it_finance" target="_blank" rel="noopener noreferrer" class="channel-link-card">
+              <div class="channel-card-head">
+                <div class="channel-card-title-row">
+                  <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="128" cy="128" r="96"></circle>
+                    <polygon points="160 128 112 96 112 160 160 128"></polygon>
+                  </svg>
                   <div>
-                    <h4 class="heading-6">Канал на YouTube</h4>
-                    <span class="caption-2 review-source">@it_finance</span>
+                    <div class="sub-title">Канал на YouTube</div>
+                    <span class="mono-label channel-handle">@it_finance</span>
                   </div>
                 </div>
-                <p class="body-6 section-lead">
-                  Открытые видеовыпуски: первая часть «Гайда по кризисам», первая часть «Гайда по недвижимости», разбор сальдирования убытков и видеоответы.
-                </p>
               </div>
-              <div>
-                <a href="https://www.youtube.com/@it_finance" target="_blank" rel="noopener noreferrer" class="btn btn-secondary button-sm">
-                  Смотреть YouTube
-                  <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <line x1="64" y1="192" x2="192" y2="64"></line>
-                    <polyline points="88 64 192 64 192 168"></polyline>
-                  </svg>
-                </a>
-              </div>
-            </article>
+              <p class="body-sm">
+                Открытые видеовыпуски: первая часть «Гайда по кризисам», первая часть «Гайда по недвижимости», разбор сальдирования убытков и видеоответы.
+              </p>
+              <span class="channel-cta-row">
+                Смотреть YouTube
+                <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="64" y1="192" x2="192" y2="64"></line>
+                  <polyline points="88 64 192 64 192 168"></polyline>
+                </svg>
+              </span>
+            </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ─── 5. TAGLINE REVEAL (B11) ────────────────────────────────── -->
     <section id="philosophy" class="tagline-section" aria-label="Ключевой принцип работы">
       <div class="container">
-        <div class="tagline-wrap">
-          <span class="caption-3 tagline-kicker">Принцип IT Finance</span>
-          <p class="heading-2" id="taglineText">
-            Не продаю курсы, сигналы<br />
-            и брокерские продукты.<br />
-            Мой доход не зависит от твоих&nbsp;сделок,<br />
-            поэтому говорю всё, что&nbsp;знаю.
+        <blockquote class="tagline-quote">
+          <p class="tagline-text">
+            Не продаю курсы, сигналы и брокерские продукты. Мой доход не зависит от твоих сделок, поэтому говорю всё, что знаю.
           </p>
-        </div>
+          <footer class="mono-label tagline-author">— Ильяс Саитов · IT Finance</footer>
+        </blockquote>
       </div>
     </section>
 
-    <!-- ─── 6. MAIN OFFER: BOOSTY TIERS ────────────────────────────── -->
     <section id="boosty" class="section">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="caption-3 section-kicker">Подписка на Boosty</span>
-          <h2 class="heading-3">Выбери уровень доступа к базе знаний</h2>
-          <p class="title-2 section-lead">
-            Можно начать с лёгкого уровня за 600 ₽ и в любой момент перейти выше без потерь или сразу открыть полную базу.
+        <div class="section-header">
+          <h2 class="section-title">Выбери уровень доступа к базе знаний</h2>
+          <p class="lead-text">
+            Можно начать с подписки за 600 ₽ и в любой момент перейти на полную базу. Можно и сразу выбрать полный доступ.
           </p>
         </div>
 
         <div class="grid-2">
-          <article class="card format-card reveal">
-            <div class="format-top">
-              <div class="format-head">
-                <h3 class="heading-6">Просто подписка</h3>
-                <span class="card-index caption-3">Лёгкий старт</span>
+          <article class="tier-card">
+            <div class="tier-top">
+              <div class="tier-head">
+                <h3 class="sub-title">Просто подписка</h3>
+                <span class="mono-label tier-tag">Лёгкий старт</span>
               </div>
-              <p class="body-6 format-desc">
-                На этом уровне доступны первые два раздела роадмапа, записи публичных консультаций, теоретическая часть по акциям и облигациям. Если понравится, можно без потерь перейти на уровень выше.
+              <p class="body-sm">
+                На этом уровне доступны первые два раздела роадмапа, <a class="inline-link" href="https://boosty.to/itfinance?postsTagsIds=21917728" target="_blank" rel="noopener noreferrer">записи публичных консультаций</a>, теоретическая часть по акциям и облигациям. Если захочешь больше практики, можно перейти на полную базу.
               </p>
-              <ul class="card-list">
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <ul class="check-list">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
                   <span>Разделы 1 и 2: база про деньги, заработок, многоработничество и потребление</span>
                 </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
                   <span>Теоретическая часть по акциям и облигациям, плюс полный гайд по золоту</span>
                 </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
-                  <span>Вторая часть «Гайда по кризисам» (эпоха с 2020 по 2026)</span>
+                  <span><a class="inline-link" href="https://boosty.to/itfinance/posts/4cdd3134-96a6-41d4-a019-01852e336bd6" target="_blank" rel="noopener noreferrer">Вторая часть «Гайда по кризисам» (2020–2026)</a></span>
                 </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
-                  <span>Записи публичных консультаций и переход на уровень выше без потерь</span>
+                  <span><a class="inline-link" href="https://boosty.to/itfinance?postsTagsIds=21917728" target="_blank" rel="noopener noreferrer">Записи публичных консультаций</a></span>
                 </li>
               </ul>
             </div>
 
-            <div class="format-bottom">
-              <div class="format-price-row">
-                <span class="heading-4">600</span>
-                <span class="body-5 format-unit">₽ в месяц</span>
+            <div class="tier-bottom">
+              <div class="price-row">
+                <span class="price-value">600</span>
+                <span class="price-unit">₽ в месяц</span>
               </div>
-              <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="btn btn-secondary button-md">
+              <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-md">
                 Оформить на Boosty
                 <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="64" y1="192" x2="192" y2="64"></line>
@@ -2282,36 +2397,36 @@
             </div>
           </article>
 
-          <article class="card card-featured format-card reveal">
-            <div class="format-top">
-              <div class="format-head">
-                <h3 class="heading-6">Самостоятельное обучение</h3>
-                <span class="card-badge-surface caption-3">Полная база знаний</span>
+          <article class="tier-card tier-card-featured">
+            <div class="tier-top">
+              <div class="tier-head">
+                <h3 class="sub-title">Самостоятельное обучение</h3>
+                <span class="mono-label tier-tag-accent">Полная база</span>
               </div>
-              <p class="body-6 format-desc">
+              <p class="body-sm">
                 Полный доступ ко всей постоянно обновляемой базе знаний: все разделы роадмапа, практические видеоразборы и каждый новый выпуск.
               </p>
-              <ul class="card-list">
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <ul class="check-list">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
                   <span>Всё, что входит в уровень «Просто подписка»</span>
                 </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
                   <span>Владение активами, скам, инфляция, политика ЦБ, вклады и валюта</span>
                 </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
                   <span>Выбор брокера, дивиденды, индексный подход и практика по акциям и облигациям</span>
                 </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
                   <span>Все новые выпуски: цикл о недвижимости, ИИС, налоги, крипто и распределение долей</span>
@@ -2319,12 +2434,12 @@
               </ul>
             </div>
 
-            <div class="format-bottom">
-              <div class="format-price-row">
-                <span class="heading-4">1 600</span>
-                <span class="body-5 format-unit">₽ в месяц</span>
+            <div class="tier-bottom">
+              <div class="price-row">
+                <span class="price-value">1 600</span>
+                <span class="price-unit">₽ в месяц</span>
               </div>
-              <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="btn btn-primary button-md">
+              <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-md">
                 Открыть полную базу
                 <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="64" y1="192" x2="192" y2="64"></line>
@@ -2335,83 +2450,70 @@
           </article>
         </div>
 
-        <div class="risk-box reveal">
-          <div class="risk-icon" aria-hidden="true">
-            <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="88 136 112 160 168 104"></polyline>
-              <path d="M40 56h176a8 8 0 0 1 8 8v48c0 88-74.26 117.13-93.54 123.51a7.83 7.83 0 0 1-4.92 0C106.26 229.13 40 200 40 112V64a8 8 0 0 1 8-8Z"></path>
-            </svg>
-          </div>
-          <div class="risk-copy">
-            <h3 class="title-2">Проверь формат бесплатно и переходи выше без потерь</h3>
-            <p class="body-6">
-              Первые части гайдов по кризисам и недвижимости открыты всем на YouTube и Boosty. Если начнёшь с «Просто подписки» за 600 ₽ и захочешь полный доступ, сможешь перейти на уровень 1 600 ₽ без потерь.
-            </p>
+        <div class="risk-note">
+          <h3 class="risk-note-title">Посмотри первые части гайдов бесплатно</h3>
+          <p class="body-sm">
+            Первые части гайдов по кризисам и недвижимости открыты всем на YouTube и Boosty. Если начнёшь с «Просто подписки» за 600 ₽ и захочешь полный доступ, сможешь перейти на уровень за 1 600 ₽.
+          </p>
+          <div class="risk-note-actions">
+            <a href="#knowledge-base" class="inline-link body-sm">Сравнить разделы по уровням ↑</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ─── 7. SECONDARY OFFER: PERSONAL CONSULTATIONS ─────────────── -->
     <section id="personal" class="section section-subtle">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="caption-3 section-kicker">Личная работа</span>
-          <h2 class="heading-3">Если нужен персональный разбор один на один</h2>
-          <p class="title-2 section-lead">
+        <div class="section-header">
+          <h2 class="section-title">Персональная консультация</h2>
+          <p class="lead-text">
             Для большинства задач хватает базы знаний на Boosty. Если ситуация срочная или нестандартная, можем разобрать её лично.
           </p>
         </div>
 
-        <div class="grid-3 process-strip">
-          <article class="card reveal">
-            <span class="card-index caption-3">Шаг 01</span>
-            <h3 class="heading-6">Контекст в Telegram</h3>
-            <p class="body-6 section-lead">
-              Описываешь ситуацию, цели и вопросы до созвона, чтобы сразу перейти к делу.
-            </p>
-          </article>
-          <article class="card reveal">
-            <span class="card-index caption-3">Шаг 02</span>
-            <h3 class="heading-6">Разбор без спешки</h3>
-            <p class="body-6 section-lead">
-              Смотрим бюджет, действующий портфель, налоги или ИП и взвешиваем риски.
-            </p>
-          </article>
-          <article class="card reveal">
-            <span class="card-index caption-3">Шаг 03</span>
-            <h3 class="heading-6">План и материалы</h3>
-            <p class="body-6 section-lead">
-              Уходишь с чётким планом, материалами под твой уровень и ответами в Telegram.
-            </p>
-          </article>
+        <div class="process-bar" aria-label="Как проходит личная работа">
+          <div class="process-step">
+            <div class="process-step-head">
+              <span class="mono-label process-step-num">01</span>
+              <a class="process-step-title inline-link" href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer">Напиши мне в Телеграм</a>
+            </div>
+            <p class="body-sm">Назначим слот для созвона. Если хочешь, можешь заранее скинуть информацию для начального контекста.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-step-head">
+              <span class="mono-label process-step-num">02</span>
+              <span class="process-step-title">Индивидуальный подход</span>
+            </div>
+            <p class="body-sm">Рассматриваем любые твои вопросы, собираем полную картину и пути развития.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-step-head">
+              <span class="mono-label process-step-num">03</span>
+              <span class="process-step-title">План и материалы</span>
+            </div>
+            <p class="body-sm">Уходишь с чётким планом, материалами под твой уровень и ответами в Telegram.</p>
+          </div>
         </div>
 
         <div class="grid-3">
-          <article class="card format-card reveal">
-            <div class="format-top">
-              <div class="format-head">
-                <h3 class="heading-6">Разовая консультация</h3>
-                <span class="card-index caption-3">Разбор</span>
+          <article class="tier-card">
+            <div class="tier-top">
+              <div class="tier-head">
+                <h3 class="sub-title">Разовая консультация</h3>
+                <span class="mono-label tier-tag">Разбор</span>
               </div>
-              <p class="body-6 format-desc">
+              <p class="body-sm">
                 Подробно разберём личную финансовую ситуацию, портфель или крупную цель и наметим понятный план.
               </p>
-              <ul class="card-list">
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <ul class="check-list">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
                   <span>Анализ текущей ситуации, счетов и инструментов</span>
                 </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="40 144 96 200 224 72"></polyline>
-                  </svg>
-                  <span>Ответы в Telegram после встречи и зачёт цены в поддержку</span>
-                </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
                   <span>Полный доступ к базе знаний на месяц</span>
@@ -2419,336 +2521,324 @@
               </ul>
             </div>
 
-            <div class="format-bottom">
-              <div class="format-price-row">
-                <span class="heading-4">5 000</span>
-                <span class="body-5 format-unit">₽</span>
+            <div class="tier-bottom">
+              <div class="price-row">
+                <span class="price-value">5 000</span>
+                <span class="price-unit">₽</span>
               </div>
-              <a href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer" class="btn btn-secondary button-sm">
+              <a href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
                 Написать в Telegram
               </a>
             </div>
           </article>
 
-          <article class="card format-card reveal">
-            <div class="format-top">
-              <div class="format-head">
-                <h3 class="heading-6">Консультация для ИП</h3>
-                <span class="card-index caption-3">Для IT</span>
+          <article class="tier-card">
+            <div class="tier-top">
+              <div class="tier-head">
+                <h3 class="sub-title">Консультация для ИП</h3>
+                <span class="mono-label tier-tag">Для IT</span>
               </div>
-              <p class="body-6 format-desc">
-                Для специалистов из IT, которые переходят на ИП или совмещают со второй работой без лишних переплат.
+              <p class="body-sm">
+                Специальный уровень подписки для тех, кто хочет:
               </p>
-              <ul class="card-list">
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <ul class="check-list">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
-                  <span>Банки, бухгалтерия и налоги без лишних расходов</span>
+                  <span>увеличить свой доход через дополнительные активности</span>
                 </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
-                  <span>Как снизить риск банковских блокировок на практике</span>
+                  <span>перейти на работу по ИП</span>
                 </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
-                  <span>Полный доступ к базе знаний на месяц</span>
+                  <span>взять вторую работу</span>
+                </li>
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="40 144 96 200 224 72"></polyline>
+                  </svg>
+                  <span>снизить налоги до минимума</span>
+                </li>
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="40 144 96 200 224 72"></polyline>
+                  </svg>
+                  <span>получить полный доступ к базе знаний на месяц</span>
                 </li>
               </ul>
+              <p class="body-sm">Сделаем открытие и обслуживание твоего ИП лёгким и ненапряжным.</p>
             </div>
 
-            <div class="format-bottom">
-              <div class="format-price-row">
-                <span class="heading-4">5 000</span>
-                <span class="body-5 format-unit">₽</span>
+            <div class="tier-bottom">
+              <div class="price-row">
+                <span class="price-value">5 000</span>
+                <span class="price-unit">₽</span>
               </div>
-              <a href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer" class="btn btn-secondary button-sm">
+              <a href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
                 Написать в Telegram
               </a>
             </div>
           </article>
 
-          <article class="card format-card reveal">
-            <div class="format-top">
-              <div class="format-head">
-                <h3 class="heading-6">Поддержка на месяц</h3>
-                <span class="card-index caption-3">Сопровождение</span>
+          <article class="tier-card">
+            <div class="tier-top">
+              <div class="tier-head">
+                <h3 class="sub-title">Поддержка на месяц</h3>
+                <span class="mono-label tier-tag">Сопровождение</span>
               </div>
-              <p class="body-6 format-desc">
-                Стартовый запуск вместе: вводный разбор, открытие нужных счетов и первые осознанные инвестиции.
-              </p>
-              <ul class="card-list">
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <p class="body-sm">Если сейчас нужно максимум внимания:</p>
+              <ul class="check-list">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
-                  <span>Личный чат в Telegram с ответами раз в день</span>
+                  <span>Не хватает времени самостоятельно погрузиться в темы, нужна поддержка и скорость</span>
                 </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
-                  <span>Сжатые учебные материалы и разбор первых сделок</span>
+                  <span>Начинаешь инвестирование и вопросов больше, чем ответов</span>
                 </li>
-                <li class="card-list-item body-6">
-                  <svg class="icon-sm card-list-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="40 144 96 200 224 72"></polyline>
                   </svg>
-                  <span>Полный доступ к базе знаний на месяц</span>
+                  <span>Происходит крупное финансовое событие (недвижимость, наследство и т. п.)</span>
+                </li>
+              </ul>
+              <p class="body-sm">В стоимость входит:</p>
+              <ul class="check-list">
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="40 144 96 200 224 72"></polyline>
+                  </svg>
+                  <span>Консультация 1:1 раз в месяц</span>
+                </li>
+                <li class="check-item">
+                  <svg class="icon-sm check-icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="40 144 96 200 224 72"></polyline>
+                  </svg>
+                  <span>Ежедневно доступный личный чат в Telegram и ответы на любые вопросы</span>
                 </li>
               </ul>
             </div>
 
-            <div class="format-bottom">
-              <div class="format-price-row">
-                <span class="heading-4">12 500</span>
-                <span class="body-5 format-unit">₽</span>
+            <div class="tier-bottom">
+              <div class="price-row">
+                <span class="price-value">12 500</span>
+                <span class="price-unit">₽</span>
               </div>
-              <a href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer" class="btn btn-secondary button-sm">
+              <a href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
                 Обсудить в Telegram
               </a>
             </div>
           </article>
         </div>
+
+        <p class="personal-direct-note">
+          На сообщения отвечаю лично в Telegram (<a href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer" class="inline-link">@constructorspb</a>).
+        </p>
       </div>
     </section>
 
-    <!-- ─── 8. SOCIAL PROOF ────────────────────────────────────────── -->
     <section id="reviews" class="section">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="caption-3 section-kicker">Отзывы</span>
-          <h2 class="heading-3">Что говорят после разборов</h2>
-          <p class="title-2 section-lead">
-            Реальные отзывы из открытого сообщества «IT менторы | Антон Назаров». Ниже можно открыть любой оригинальный скриншот.
+        <div class="section-header">
+          <h2 class="section-title">Что говорят после консультаций</h2>
+          <p class="lead-text">
+            Реальные отзывы из сообщества «ОМ». Ниже можно открыть любой оригинальный скриншот.
           </p>
         </div>
 
         <div class="grid-2">
-          <article class="card review-card reveal">
+          <article class="review-card">
             <div class="review-top">
-              <div class="card-icon-box" aria-hidden="true">
-                <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M108 144H40a8 8 0 0 1-8-8V72a8 8 0 0 1 8-8h60a8 8 0 0 1 8 8v88a40 40 0 0 1-40 40"></path>
-                  <path d="M224 144h-68a8 8 0 0 1-8-8V72a8 8 0 0 1 8-8h60a8 8 0 0 1 8 8v88a40 40 0 0 1-40 40"></path>
-                </svg>
-              </div>
-              <h3 class="title-2">Старт после формирования подушки безопасности</h3>
-              <p class="body-6 section-lead">
+              <span class="mono-label review-kicker">Сообщество «ОМ»</span>
+              <h3 class="sub-title">Старт после формирования подушки безопасности</h3>
+              <p class="review-quote">
                 «Обратился за консультацией по финансам к Ильясу, когда сформировал финансовую подушку безопасности и появился вопрос, куда двигаться дальше. Изучили мою ситуацию, разобрали разные инвестиционные инструменты, примерили их к моим потребностям, отобрали наиболее пригодные для дальнейшего освоения и применения. Получил по ним литературу и первичные учебные материалы.»
               </p>
             </div>
             <div class="review-footer">
-              <span class="caption-2 review-source">IT менторы · Антон Назаров</span>
-              <button type="button" class="btn btn-secondary button-sm" data-review-index="0">
+              <button type="button" class="btn btn-secondary btn-sm" data-review-index="0">
                 Открыть оригинал
               </button>
             </div>
           </article>
 
-          <article class="card review-card reveal">
+          <article class="review-card">
             <div class="review-top">
-              <div class="card-icon-box" aria-hidden="true">
-                <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M108 144H40a8 8 0 0 1-8-8V72a8 8 0 0 1 8-8h60a8 8 0 0 1 8 8v88a40 40 0 0 1-40 40"></path>
-                  <path d="M224 144h-68a8 8 0 0 1-8-8V72a8 8 0 0 1 8-8h60a8 8 0 0 1 8 8v88a40 40 0 0 1-40 40"></path>
-                </svg>
-              </div>
-              <h3 class="title-2">Жилищный вопрос и разбор портфеля акций</h3>
-              <p class="body-6 section-lead">
+              <span class="mono-label review-kicker">Сообщество «ОМ»</span>
+              <h3 class="sub-title">Жилищный вопрос и разбор портфеля акций</h3>
+              <p class="review-quote">
                 «Я искал совета по управлению доходами и расходами, чтобы надежно решить жилищный вопрос в ближайшее время. Мы внимательно изучили мою ситуацию, обсудили все детали и закрыли много вопросов, наметили четкий план действий. Также подробно разобрали мой существующий портфель акций. Ильяс дал рекомендации по улучшению и объяснил, почему стоит внести изменения.»
               </p>
             </div>
             <div class="review-footer">
-              <span class="caption-2 review-source">IT менторы · Антон Назаров</span>
-              <button type="button" class="btn btn-secondary button-sm" data-review-index="1">
+              <button type="button" class="btn btn-secondary btn-sm" data-review-index="1">
                 Открыть оригинал
               </button>
             </div>
           </article>
 
-          <article class="card review-card reveal">
+          <article class="review-card">
             <div class="review-top">
-              <div class="card-icon-box" aria-hidden="true">
-                <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M108 144H40a8 8 0 0 1-8-8V72a8 8 0 0 1 8-8h60a8 8 0 0 1 8 8v88a40 40 0 0 1-40 40"></path>
-                  <path d="M224 144h-68a8 8 0 0 1-8-8V72a8 8 0 0 1 8-8h60a8 8 0 0 1 8 8v88a40 40 0 0 1-40 40"></path>
-                </svg>
-              </div>
-              <h3 class="title-2">Долгосрочный портфель и геолокационные риски</h3>
-              <p class="body-6 section-lead">
+              <span class="mono-label review-kicker">Сообщество «ОМ»</span>
+              <h3 class="sub-title">Долгосрочный портфель и геолокационные риски</h3>
+              <p class="review-quote">
                 «Уже имея некоторый опыт в инвестициях, обратился к Ильясу за консультацией в составлении долгосрочного инвестиционного портфеля. Ильяс помог разобраться с геолокационными рисками, ответил на вопросы о разных активах, инструментах, полностью выслушал мою ситуацию и дал точечные рекомендации конкретно под мой кейс. Дал сжатые обучающие материалы точно под мои запросы.»
               </p>
             </div>
             <div class="review-footer">
-              <span class="caption-2 review-source">IT менторы · Антон Назаров</span>
-              <button type="button" class="btn btn-secondary button-sm" data-review-index="3">
+              <button type="button" class="btn btn-secondary btn-sm" data-review-index="3">
                 Открыть оригинал
               </button>
             </div>
           </article>
 
-          <article class="card review-card reveal">
+          <article class="review-card">
             <div class="review-top">
-              <div class="card-icon-box" aria-hidden="true">
-                <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M108 144H40a8 8 0 0 1-8-8V72a8 8 0 0 1 8-8h60a8 8 0 0 1 8 8v88a40 40 0 0 1-40 40"></path>
-                  <path d="M224 144h-68a8 8 0 0 1-8-8V72a8 8 0 0 1 8-8h60a8 8 0 0 1 8 8v88a40 40 0 0 1-40 40"></path>
-                </svg>
-              </div>
-              <h3 class="title-2">Практические советы и план с динамикой</h3>
-              <p class="body-6 section-lead">
+              <span class="mono-label review-kicker">Сообщество «ОМ»</span>
+              <h3 class="sub-title">Практические советы и план с динамикой</h3>
+              <p class="review-quote">
                 «Очень понравилась консультация по личным финансам, разобрали персонально мою ситуацию, получил много полезных советов, которые могу сразу применить на деле. Ильяс оставил о себе впечатление очень положительное, компетенция сразу чувствуется и также понравилось, что видна заинтересованность в решении моих проблем и настоящее желание помочь. Наметили конкретный план действий, через несколько месяцев обращусь снова для отслеживания динамики.»
               </p>
             </div>
             <div class="review-footer">
-              <span class="caption-2 review-source">IT менторы · Антон Назаров</span>
-              <button type="button" class="btn btn-secondary button-sm" data-review-index="4">
+              <button type="button" class="btn btn-secondary btn-sm" data-review-index="4">
                 Открыть оригинал
               </button>
             </div>
           </article>
         </div>
 
-        <div class="review-thumbs-wrap reveal">
-          <div class="review-thumbs-header">
-            <p class="caption-2 review-source">Нажми на скриншот, чтобы прочитать отзыв целиком</p>
-          </div>
+        <div class="review-thumbs-wrap">
+          <p class="caption-text">Нажми на скриншот, чтобы прочитать отзыв целиком</p>
           <div class="review-thumbs-grid">
-            <button type="button" class="thumb-btn" data-review-index="0" aria-label="Открыть скриншот отзыва 1 из 7">
+            <button type="button" class="thumb-btn" data-review-index="0" aria-label="Открыть оригинал отзыва 1 из 7: Подушка и старт">
               <img src="img/reviews/1.png" alt="Скриншот отзыва клиента о разборе финансовой подушки и подборе инвестиционных инструментов" loading="lazy" />
+              <span class="thumb-caption">Подушка и старт</span>
             </button>
-            <button type="button" class="thumb-btn" data-review-index="1" aria-label="Открыть скриншот отзыва 2 из 7">
+            <button type="button" class="thumb-btn" data-review-index="1" aria-label="Открыть оригинал отзыва 2 из 7: Жильё и портфель">
               <img src="img/reviews/2.png" alt="Скриншот отзыва клиента о решении жилищного вопроса и улучшении портфеля акций" loading="lazy" />
+              <span class="thumb-caption">Жильё и портфель</span>
             </button>
-            <button type="button" class="thumb-btn" data-review-index="2" aria-label="Открыть скриншот отзыва 3 из 7">
+            <button type="button" class="thumb-btn" data-review-index="2" aria-label="Открыть оригинал отзыва 3 из 7: Подход и подача">
               <img src="img/reviews/3.png" alt="Скриншот отзыва клиента о качестве менторства и тактичной подаче" loading="lazy" />
+              <span class="thumb-caption">Подход и подача</span>
             </button>
-            <button type="button" class="thumb-btn" data-review-index="3" aria-label="Открыть скриншот отзыва 4 из 7">
+            <button type="button" class="thumb-btn" data-review-index="3" aria-label="Открыть оригинал отзыва 4 из 7: Портфель и риски">
               <img src="img/reviews/4.png" alt="Скриншот отзыва клиента о составлении долгосрочного портфеля и геолокационных рисках" loading="lazy" />
+              <span class="thumb-caption">Портфель и риски</span>
             </button>
-            <button type="button" class="thumb-btn" data-review-index="4" aria-label="Открыть скриншот отзыва 5 из 7">
+            <button type="button" class="thumb-btn" data-review-index="4" aria-label="Открыть оригинал отзыва 5 из 7: План действий">
               <img src="img/reviews/5.png" alt="Скриншот отзыва клиента о конкретном плане действий и практических советах" loading="lazy" />
+              <span class="thumb-caption">План действий</span>
             </button>
-            <button type="button" class="thumb-btn" data-review-index="5" aria-label="Открыть скриншот отзыва 6 из 7">
+            <button type="button" class="thumb-btn" data-review-index="5" aria-label="Открыть оригинал отзыва 6 из 7: Первая консультация">
               <img src="img/reviews/6.png" alt="Скриншот отзыва клиента о первом опыте финансовой консультации и распределении финансов" loading="lazy" />
+              <span class="thumb-caption">Первая консультация</span>
             </button>
-            <button type="button" class="thumb-btn" data-review-index="6" aria-label="Открыть скриншот отзыва 7 из 7">
+            <button type="button" class="thumb-btn" data-review-index="6" aria-label="Открыть оригинал отзыва 7 из 7: Материалы и созвон">
               <img src="img/reviews/7.png" alt="Скриншот отзыва клиента об индивидуальном подходе и подробных материалах после созвона" loading="lazy" />
+              <span class="thumb-caption">Материалы и созвон</span>
             </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ─── 9. FAQ ─────────────────────────────────────────────────── -->
     <section id="faq" class="section section-subtle">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="caption-3 section-kicker">Частые вопросы</span>
-          <h2 class="heading-3">Что обычно спрашивают до старта</h2>
-          <p class="title-2 section-lead">
-            Прямые ответы про формат базы знаний, уровни на Boosty и личную работу.
-          </p>
+        <div class="section-header">
+          <h2 class="section-title">Что обычно спрашивают до старта</h2>
         </div>
 
         <div class="faq-list">
-          <details class="faq-item reveal" open>
-            <summary class="faq-summary title-2">
+          <details class="faq-item" open>
+            <summary class="faq-summary">
               <span>Почему это база знаний, а не учебный курс?</span>
-              <svg class="icon faq-caret" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="208 96 128 176 48 96"></polyline>
-              </svg>
+              <span class="faq-plus" aria-hidden="true"></span>
             </summary>
-            <p class="body-6 faq-answer">
-              Здесь нет жёсткого расписания, домашних заданий и финального экзамена. Это живая, постоянно обновляемая база знаний на Boosty: текстовые и видеогайды выстроены в логичную цепочку от устройства денег до акций, облигаций, недвижимости и работы с кризисами, и регулярно дополняются новыми разборами.
+            <p class="body-sm faq-answer">
+              Здесь нет жёсткого расписания, домашних заданий и финального экзамена. Это живая, постоянно обновляемая база знаний на Boosty: текстовые и видеогайды выстроены в логичную цепочку от устройства денег до акций, облигаций, недвижимости и работы с кризисами. Гайды регулярно дополняются новыми разборами, устаревшие данные обновляются и заменяются.
             </p>
           </details>
 
-          <details class="faq-item reveal">
-            <summary class="faq-summary title-2">
+          <details class="faq-item">
+            <summary class="faq-summary">
               <span>Чем отличается «Просто подписка» за 600 ₽ от уровня за 1 600 ₽ и как перейти выше?</span>
-              <svg class="icon faq-caret" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="208 96 128 176 48 96"></polyline>
-              </svg>
+              <span class="faq-plus" aria-hidden="true"></span>
             </summary>
-            <p class="body-6 faq-answer">
-              На уровне «Просто подписка» за 600 ₽ в месяц открыты первые два раздела роадмапа, теоретическая часть по акциям и облигациям, гайд по золоту, вторая часть «Гайда по кризисам» и записи публичных консультаций. Уровень «Самостоятельное обучение» за 1 600 ₽ открывает всю базу целиком, включая практические разборы и все новые выпуски. Если уровень за 600 ₽ понравится, на Boosty можно без потерь перейти выше.
+            <p class="body-sm faq-answer">
+              На уровне «Просто подписка» за 600 ₽ в месяц открыты первые два раздела роадмапа, теоретическая часть по акциям и облигациям, гайд по золоту, вторая часть «Гайда по кризисам» и <a class="inline-link" href="https://boosty.to/itfinance?postsTagsIds=21917728" target="_blank" rel="noopener noreferrer">записи публичных консультаций</a>. Уровень «Самостоятельное обучение» за 1 600 ₽ открывает всю базу целиком, включая практические разборы и все новые выпуски. Если захочешь открыть полную базу, уровень подписки можно сменить на Boosty.
             </p>
           </details>
 
-          <details class="faq-item reveal">
-            <summary class="faq-summary title-2">
+          <details class="faq-item">
+            <summary class="faq-summary">
               <span>Ты продаёшь сигналы, рекламу или продукты конкретных брокеров?</span>
-              <svg class="icon faq-caret" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="208 96 128 176 48 96"></polyline>
-              </svg>
+              <span class="faq-plus" aria-hidden="true"></span>
             </summary>
-            <p class="body-6 faq-answer">
+            <p class="body-sm faq-answer">
               Нет. Я не даю торговых сигналов, не продаю списки «что купить», не размещаю рекламу и не получаю комиссий от брокеров и управляющих компаний. Мой доход не зависит от твоих сделок, поэтому я свободно делюсь опытом.
             </p>
           </details>
 
-          <details class="faq-item reveal">
-            <summary class="faq-summary title-2">
+          <details class="faq-item">
+            <summary class="faq-summary">
               <span>Где посмотреть твои материалы бесплатно до подписки?</span>
-              <svg class="icon faq-caret" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="208 96 128 176 48 96"></polyline>
-              </svg>
+              <span class="faq-plus" aria-hidden="true"></span>
             </summary>
-            <p class="body-6 faq-answer">
+            <p class="body-sm faq-answer">
               Регулярные заметки про рынки, налоги, политику ЦБ и ответы на вопросы читателей выходят в Telegram на канале @it_finances. Открытые видео, включая первые части гайдов по кризисам и недвижимости, доступны на YouTube @it_finance и в открытых постах на Boosty.
             </p>
           </details>
 
-          <details class="faq-item reveal">
-            <summary class="faq-summary title-2">
+          <details class="faq-item">
+            <summary class="faq-summary">
               <span>У меня пока небольшая сумма или только финансовая подушка. Мне не рано?</span>
-              <svg class="icon faq-caret" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="208 96 128 176 48 96"></polyline>
-              </svg>
+              <span class="faq-plus" aria-hidden="true"></span>
             </summary>
-            <p class="body-6 faq-answer">
-              Не рано. Первые разделы базы знаний и многие вопросы читателей посвящены именно доходу, расходам, финансовой подушке и безопасному старту без типичных ошибок.
+            <p class="body-sm faq-answer">
+              Не рано. В первых разделах разбираем, как вести учёт доходов и расходов, собрать финансовую подушку и избежать типичных ошибок на старте.
             </p>
           </details>
 
-          <details class="faq-item reveal">
-            <summary class="faq-summary title-2">
-              <span>Как проходит личная консультация и с чем конкретно я уйду после неё?</span>
-              <svg class="icon faq-caret" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="208 96 128 176 48 96"></polyline>
-              </svg>
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Как записаться на персональную консультацию и что мы обсудим?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
             </summary>
-            <p class="body-6 faq-answer">
-              Перед созвоном ты кратко описываешь ситуацию и вопросы в Telegram. На встрече мы разбираем счета, бюджет, действующий портфель или переход на ИП. После созвона у тебя остаётся чёткий план действий, подборка материалов под твой уровень и ответы на уточняющие вопросы в Telegram.
+            <p class="body-sm faq-answer">
+              <a class="inline-link" href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer">Напиши мне в Telegram</a> — договоримся о времени созвона. Если хочешь, заранее расскажи, что тебя волнует. На встрече разберём твои вопросы, посмотрим, какие у тебя есть варианты, и наметим следующие шаги. Я подберу материалы по темам, которые мы обсудим.
             </p>
           </details>
 
-          <details class="faq-item reveal">
-            <summary class="faq-summary title-2">
+          <details class="faq-item">
+            <summary class="faq-summary">
               <span>Кому подойдёт отдельная консультация по ИП?</span>
-              <svg class="icon faq-caret" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="208 96 128 176 48 96"></polyline>
-              </svg>
+              <span class="faq-plus" aria-hidden="true"></span>
             </summary>
-            <p class="body-6 faq-answer">
-              Специалистам из IT, которые планируют переход на работу через ИП или совмещение со второй работой. Разбираем выбор банка и бухгалтерии без лишних расходов, налоговые нюансы и способы снизить риск банковских блокировок.
+            <p class="body-sm faq-answer">
+              Специалистам из IT, которые планируют переход на работу через ИП или совмещение со второй работой. Сравним расходы на банк и бухгалтерию, обсудим налоги и разберёмся, как снизить риск блокировки счёта.
             </p>
           </details>
 
-          <details class="faq-item reveal">
-            <summary class="faq-summary title-2">
+          <details class="faq-item">
+            <summary class="faq-summary">
               <span>Это официальная инвестиционная рекомендация?</span>
-              <svg class="icon faq-caret" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="208 96 128 176 48 96"></polyline>
-              </svg>
+              <span class="faq-plus" aria-hidden="true"></span>
             </summary>
-            <p class="body-6 faq-answer">
+            <p class="body-sm faq-answer">
               Нет. Всё, чем я делюсь на Boosty, YouTube, в канале и на консультациях, отражает личный опыт и мнение и не является индивидуальной инвестиционной рекомендацией в юридическом смысле. Ответственность за свои деньги и решения всегда несёшь ты сам.
             </p>
           </details>
@@ -2756,18 +2846,17 @@
       </div>
     </section>
 
-    <!-- ─── 10. FINAL CTA ──────────────────────────────────────────── -->
-    <section id="cta" class="section">
+    <section id="cta" class="cta-section">
       <div class="container">
-        <div class="cta-box reveal">
+        <div class="cta-band">
           <div class="cta-copy">
-            <h2 class="heading-3">Начни с канала @it_finances или базы знаний на Boosty</h2>
-            <p class="title-2 cta-sub">
+            <h2 class="section-title">Начни с канала @it_finances или базы знаний на Boosty</h2>
+            <p class="lead-text">
               В Telegram выходят регулярные разборы, на YouTube лежат открытые видео, а вся система от устройства денег до портфеля и кризисов собрана на Boosty.
             </p>
           </div>
           <div class="cta-actions">
-            <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="btn btn-light button-lg">
+            <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
               <svg class="icon" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="224" y1="32" x2="112" y2="144"></line>
                 <path d="M224 32 152 224l-40-80-80-40Z"></path>
@@ -2775,10 +2864,10 @@
               Подписаться на @it_finances
             </a>
             <div class="cta-secondary-links">
-              <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-dark button-sm">
+              <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
                 База знаний на Boosty
               </a>
-              <a href="https://www.youtube.com/@it_finance" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-dark button-sm">
+              <a href="https://www.youtube.com/@it_finance" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
                 Видео на YouTube
               </a>
             </div>
@@ -2792,54 +2881,50 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <div class="heading-5 footer-brand-title">
-            <span class="brand-dot" aria-hidden="true"></span>
-            IT Finance
-          </div>
-          <p class="body-6 footer-desc">
+          <div class="footer-brand-title">IT Finance</div>
+          <p class="footer-desc">
             Ильяс Саитов · программист, бэкендер, 20 лет в инвестициях. Постоянно обновляемая база знаний о личных финансах и защите капитала для специалистов из IT.
           </p>
         </div>
 
         <div class="footer-nav-grid">
           <div class="footer-col">
-            <span class="caption-3 footer-col-title">Разделы</span>
-            <a href="#situations" class="body-6 footer-link">Задачи</a>
-            <a href="#knowledge-base" class="body-6 footer-link">База знаний</a>
-            <a href="#trust" class="body-6 footer-link">Подход и каналы</a>
-            <a href="#boosty" class="body-6 footer-link">Подписка на Boosty</a>
-            <a href="#personal" class="body-6 footer-link">Личный разбор</a>
-            <a href="#reviews" class="body-6 footer-link">Отзывы</a>
-            <a href="#faq" class="body-6 footer-link">Вопросы и ответы</a>
+            <span class="mono-label footer-col-title">Разделы</span>
+            <a href="#situations" class="footer-link">Задачи</a>
+            <a href="#knowledge-base" class="footer-link">База знаний</a>
+            <a href="#trust" class="footer-link">Подход и каналы</a>
+            <a href="#boosty" class="footer-link">Подписка на Boosty</a>
+            <a href="#personal" class="footer-link">Персональная консультация</a>
+            <a href="#reviews" class="footer-link">Отзывы</a>
+            <a href="#faq" class="footer-link">Вопросы и ответы</a>
           </div>
           <div class="footer-col">
-            <span class="caption-3 footer-col-title">Площадки</span>
-            <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="body-6 footer-link">Telegram @it_finances</a>
-            <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="body-6 footer-link">Boosty (база знаний)</a>
-            <a href="https://www.youtube.com/@it_finance" target="_blank" rel="noopener noreferrer" class="body-6 footer-link">YouTube @it_finance</a>
-            <a href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer" class="body-6 footer-link">Личка @constructorspb</a>
-            <a href="#top" class="body-6 footer-link">Наверх страницы</a>
+            <span class="mono-label footer-col-title">Площадки</span>
+            <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram @it_finances</a>
+            <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="footer-link">Boosty (база знаний)</a>
+            <a href="https://www.youtube.com/@it_finance" target="_blank" rel="noopener noreferrer" class="footer-link">YouTube @it_finance</a>
+            <a href="https://t.me/constructorspb" target="_blank" rel="noopener noreferrer" class="footer-link">Личка @constructorspb</a>
+            <a href="#top" class="footer-link">Наверх страницы</a>
           </div>
         </div>
       </div>
 
       <div class="footer-disclaimer">
-        <span class="caption-3 footer-disclaimer-label">Важное примечание и конфиденциальность</span>
-        <p class="caption-2 footer-disclaimer-text">
-          Ответственность за свои деньги несёшь ты сам. Моих советов слушай, но решения принимай самостоятельно. Всё, что я рассказываю на сайте, в базе знаний на Boosty, на YouTube, в канале и на консультациях, отражает личный опыт и мнение и не является индивидуальной инвестиционной рекомендацией в юридическом смысле. Сайт работает как статическая страница без cookies и сторонних систем аналитики.
+        <span class="footer-disclaimer-label">Важное примечание и конфиденциальность</span>
+        <p class="footer-disclaimer-text">
+          Ответственность за свои деньги несёшь ты сам. Моих советов слушай, но решения принимай самостоятельно. Всё, что я рассказываю на сайте, в базе знаний на Boosty, на YouTube, в канале и на консультациях, отражает личный опыт и мнение и не является индивидуальной инвестиционной рекомендацией в юридическом смысле. Это статическая страница. Она не использует cookies и сторонние системы аналитики.
         </p>
       </div>
 
-      <div class="caption-2 footer-copy">© 2026 IT Finance · Ильяс Саитов</div>
+      <div class="footer-copy">© 2026 IT Finance · Ильяс Саитов</div>
     </div>
   </footer>
 
-  <!-- ─── REVIEW LIGHTBOX DIALOG ──────────────────────────────────── -->
   <dialog class="lightbox" id="reviewDialog" aria-labelledby="reviewDialogTitle">
     <div class="lightbox-inner">
       <div class="lightbox-bar">
-        <span class="title-3" id="reviewDialogTitle">Отзыв из сообщества «IT менторы»</span>
-        <button type="button" class="btn btn-secondary button-sm" id="reviewClose" aria-label="Закрыть просмотр отзыва">
+        <span class="lightbox-title" id="reviewDialogTitle">Подушка и старт</span>
+        <button type="button" class="btn btn-secondary btn-sm" id="reviewClose" aria-label="Закрыть просмотр отзыва">
           <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="200" y1="56" x2="56" y2="200"></line>
             <line x1="200" y1="200" x2="56" y2="56"></line>
@@ -2847,16 +2932,20 @@
           Закрыть
         </button>
       </div>
+      <a class="lightbox-image-link inline-link" id="reviewFullImage"
+         href="img/reviews/1.png" target="_blank" rel="noopener noreferrer">
+        Открыть оригинал (в новой вкладке)
+      </a>
       <img class="lightbox-img" id="reviewDialogImg" src="img/reviews/1.png" alt="Увеличенный скриншот отзыва клиента" />
       <div class="lightbox-controls">
-        <button type="button" class="btn btn-secondary button-sm" id="reviewPrev">
+        <button type="button" class="btn btn-secondary btn-sm" id="reviewPrev">
           <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polyline points="160 208 80 128 160 48"></polyline>
           </svg>
           Предыдущий
         </button>
-        <span class="caption-1" id="reviewCounter">1 / 7</span>
-        <button type="button" class="btn btn-secondary button-sm" id="reviewNext">
+        <span class="mono-label tabular" id="reviewCounter" aria-live="polite">1 / 7</span>
+        <button type="button" class="btn btn-secondary btn-sm" id="reviewNext">
           Следующий
           <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polyline points="96 48 176 128 96 208"></polyline>
@@ -2867,31 +2956,23 @@
   </dialog>
 
   <script>
+    const crisisYears = document.querySelectorAll('.crisis-year');
+    const crisisDetail = document.getElementById('crisis-detail');
+    for (const year of crisisYears) {
+      year.addEventListener('click', () => {
+        for (const button of crisisYears) {
+          button.setAttribute('aria-pressed', String(button === year));
+        }
+        crisisDetail.replaceChildren(year.dataset.first, document.createElement('br'), year.dataset.second);
+      });
+    }
+
     (function () {
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      // ── 1. Scroll reveals (IntersectionObserver, replay once) ────
-      const revealEls = document.querySelectorAll('.reveal');
-      if (reducedMotion || !('IntersectionObserver' in window)) {
-        revealEls.forEach((el) => el.classList.add('is-visible'));
-      } else {
-        const revealObserver = new IntersectionObserver(
-          (entries, observer) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
-                observer.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.12 }
-        );
-        revealEls.forEach((el) => revealObserver.observe(el));
-      }
-
-      // ── 2. Active nav link tracking ──────────────────────────────
+      // Активный пункт в шапке
       const navLinks = document.querySelectorAll('[data-nav-target]');
-      const trackedSections = ['knowledge-base', 'trust', 'boosty', 'faq']
+      const trackedSections = ['knowledge-base', 'trust', 'boosty', 'personal', 'reviews', 'faq']
         .map((id) => document.getElementById(id))
         .filter(Boolean);
 
@@ -2913,12 +2994,12 @@
               }
             });
           },
-          { rootMargin: '-35% 0px -50% 0px', threshold: 0 }
+          { rootMargin: '-30% 0px -55% 0px', threshold: 0 }
         );
         trackedSections.forEach((sec) => navObserver.observe(sec));
       }
 
-      // ── 3. Mobile menu toggle ────────────────────────────────────
+      // Мобильное меню
       const navToggle = document.getElementById('navToggle');
       const mobileMenu = document.getElementById('mobileMenu');
 
@@ -2934,7 +3015,7 @@
             if (!mobileMenu.classList.contains('is-open')) {
               mobileMenu.hidden = true;
             }
-          }, reducedMotion ? 0 : 400);
+          }, reducedMotion ? 0 : 240);
         }
       }
 
@@ -2956,108 +3037,88 @@
         }
       });
 
-      // ── 4. Mandatory Tagline Reveal (B11, rAF throttled) ─────────
-      const taglineEl = document.getElementById('taglineText');
-      if (taglineEl) {
-        const fragment = document.createDocumentFragment();
-        const wordSpans = [];
+      // Фильтр уровней доступа в базе знаний
+      const roadmapList = document.getElementById('roadmapList');
+      const tierSummary = document.getElementById('tierSummary');
+      const tierButtons = document.querySelectorAll('[data-tier-filter]');
+      const tierDescriptions = {
+        free: 'Бесплатные материалы доступны на Boosty и YouTube.',
+        '600': 'На уровне 600 ₽ открыты разделы 1 и 2, теория по акциям и облигациям, гайд по золоту, обе части гайда по кризисам и записи публичных разборов.',
+        '1600': 'Это основной уровень подписки. Доступны все материалы.'
+      };
 
-        Array.from(taglineEl.childNodes).forEach((node) => {
-          if (node.nodeType === Node.TEXT_NODE) {
-            const parts = node.textContent.split(/(\s+)/);
-            parts.forEach((part) => {
-              if (!part) return;
-              if (/^\s+$/.test(part)) {
-                fragment.appendChild(document.createTextNode(part));
-              } else {
-                const span = document.createElement('span');
-                span.className = reducedMotion ? 'tagline-word is-active' : 'tagline-word';
-                span.textContent = part;
-                fragment.appendChild(span);
-                wordSpans.push(span);
-              }
-            });
-          } else if (node.nodeName === 'BR') {
-            fragment.appendChild(document.createElement('br'));
+      tierButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-tier-filter');
+          tierButtons.forEach((item) => {
+            item.setAttribute('aria-pressed', item === btn ? 'true' : 'false');
+          });
+          if (roadmapList) {
+            roadmapList.setAttribute('data-active-filter', filter);
+          }
+          if (tierSummary && tierDescriptions[filter]) {
+            tierSummary.textContent = tierDescriptions[filter];
           }
         });
+      });
 
-        taglineEl.textContent = '';
-        taglineEl.appendChild(fragment);
-
-        if (!reducedMotion && wordSpans.length > 0) {
-          let rafPending = false;
-          const updateTaglineWords = () => {
-            rafPending = false;
-            const rect = taglineEl.getBoundingClientRect();
-            const vh = window.innerHeight || document.documentElement.clientHeight;
-            const startY = vh * 0.85;
-            const endY = vh * 0.35;
-            const progress = Math.min(1, Math.max(0, (startY - rect.top) / (startY - endY)));
-            const activeCount = Math.floor(progress * wordSpans.length);
-            wordSpans.forEach((span, idx) => {
-              span.classList.toggle('is-active', idx < activeCount || progress >= 0.99);
-            });
-          };
-
-          const onScrollOrResize = () => {
-            if (!rafPending) {
-              rafPending = true;
-              requestAnimationFrame(updateTaglineWords);
-            }
-          };
-
-          window.addEventListener('scroll', onScrollOrResize, { passive: true });
-          window.addEventListener('resize', onScrollOrResize, { passive: true });
-          updateTaglineWords();
-        }
-      }
-
-      // ── 5. Review Screenshot Lightbox ────────────────────────────
+      // Лайтбокс скриншотов отзывов
       const reviews = [
         {
           src: 'img/reviews/1.png',
-          alt: 'Скриншот отзыва 1 из сообщества «IT менторы»: разбор финансовой подушки и подбор инструментов'
+          title: 'Старт после формирования подушки безопасности',
+          alt: 'Скриншот отзыва 1 из сообщества «ОМ»: разбор финансовой подушки и подбор инструментов'
         },
         {
           src: 'img/reviews/2.png',
-          alt: 'Скриншот отзыва 2 из сообщества «IT менторы»: решение жилищного вопроса и разбор портфеля акций'
+          title: 'Жилищный вопрос и разбор портфеля акций',
+          alt: 'Скриншот отзыва 2 из сообщества «ОМ»: решение жилищного вопроса и разбор портфеля акций'
         },
         {
           src: 'img/reviews/3.png',
-          alt: 'Скриншот отзыва 3 из сообщества «IT менторы»: о качестве менторства и тактичной подаче'
+          title: 'О качестве менторства и тактичной подаче',
+          alt: 'Скриншот отзыва 3 из сообщества «ОМ»: о качестве менторства и тактичной подаче'
         },
         {
           src: 'img/reviews/4.png',
-          alt: 'Скриншот отзыва 4 из сообщества «IT менторы»: долгосрочный портфель и геолокационные риски'
+          title: 'Долгосрочный портфель и геолокационные риски',
+          alt: 'Скриншот отзыва 4 из сообщества «ОМ»: долгосрочный портфель и геолокационные риски'
         },
         {
           src: 'img/reviews/5.png',
-          alt: 'Скриншот отзыва 5 из сообщества «IT менторы»: конкретный план действий и практические советы'
+          title: 'Практические советы и план с динамикой',
+          alt: 'Скриншот отзыва 5 из сообщества «ОМ»: конкретный план действий и практические советы'
         },
         {
           src: 'img/reviews/6.png',
-          alt: 'Скриншот отзыва 6 из сообщества «IT менторы»: первый опыт финансовой консультации'
+          title: 'Первый опыт финансовой консультации',
+          alt: 'Скриншот отзыва 6 из сообщества «ОМ»: первый опыт финансовой консультации'
         },
         {
           src: 'img/reviews/7.png',
-          alt: 'Скриншот отзыва 7 из сообщества «IT менторы»: индивидуальный подход и материалы после встречи'
+          title: 'Индивидуальный подход и материалы после встречи',
+          alt: 'Скриншот отзыва 7 из сообщества «ОМ»: индивидуальный подход и материалы после встречи'
         }
       ];
 
       const dialog = document.getElementById('reviewDialog');
+      const dialogTitle = document.getElementById('reviewDialogTitle');
       const dialogImg = document.getElementById('reviewDialogImg');
+      const fullImageLink = document.getElementById('reviewFullImage');
       const dialogCounter = document.getElementById('reviewCounter');
       const closeBtn = document.getElementById('reviewClose');
       const prevBtn = document.getElementById('reviewPrev');
       const nextBtn = document.getElementById('reviewNext');
       let currentReview = 0;
+      let touchStartX = null;
 
       function renderReview(idx) {
         currentReview = (idx + reviews.length) % reviews.length;
         const item = reviews[currentReview];
+        if (dialogTitle) dialogTitle.textContent = item.title;
         dialogImg.src = item.src;
         dialogImg.alt = item.alt;
+        fullImageLink.href = item.src;
         dialogCounter.textContent = (currentReview + 1) + ' / ' + reviews.length;
       }
 
@@ -3091,6 +3152,19 @@
         if (e.key === 'ArrowLeft') renderReview(currentReview - 1);
         if (e.key === 'ArrowRight') renderReview(currentReview + 1);
       });
+
+      dialogImg.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].clientX;
+      }, { passive: true });
+
+      dialogImg.addEventListener('touchend', (e) => {
+        if (touchStartX === null) return;
+        const deltaX = e.changedTouches[0].clientX - touchStartX;
+        touchStartX = null;
+        if (Math.abs(deltaX) >= 40) {
+          renderReview(deltaX < 0 ? currentReview + 1 : currentReview - 1);
+        }
+      }, { passive: true });
     })();
   </script>
 </body>

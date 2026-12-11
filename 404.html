@@ -8,9 +8,13 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
+      --font-serif: 'Literata', Georgia, serif;
+      --font-sans: 'Manrope', system-ui, -apple-system, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
       --bg-page: #F4F2EE;
       --bg-surface: #FFFFFF;
       --bg-surface-hover: #F9F8F5;
@@ -18,38 +22,35 @@
       --bg-ink-hover: #272A2F;
 
       --text-primary: #15171A;
-      --text-secondary: #5D6166;
-      --text-muted: #6C6962;
+      --text-secondary: #4E5258;
       --text-on-ink: #F4F2EE;
 
       --accent: #B03A2E;
-      --border: #DDD9D1;
-      --border-strong: #C5C0B6;
+      --border: #D9D4CB;
+      --border-strong: #BFB9AE;
 
-      --space-0: 0px;
       --space-75: 8px;
       --space-100: 12px;
       --space-200: 16px;
       --space-300: 24px;
-      --space-400: 32px;
       --space-600: 48px;
 
-      --radius-lg: 8px;
-      --radius-3xl: 24px;
+      --radius-sm: 6px;
+      --radius-lg: 10px;
 
       --ease: cubic-bezier(0.22, 1, 0.36, 1);
-      --duration-ui: 300ms;
+      --duration-ui: 220ms;
     }
 
     *, *::before, *::after {
       box-sizing: border-box;
-      margin: var(--space-0);
-      padding: var(--space-0);
+      margin: 0;
+      padding: 0;
     }
 
     body {
       min-height: 100vh;
-      font-family: 'Manrope', system-ui, sans-serif;
+      font-family: var(--font-sans);
       font-style: normal;
       background-color: var(--bg-page);
       color: var(--text-primary);
@@ -70,34 +71,30 @@
       outline-offset: 2px;
     }
 
-    .heading-2 {
-      font-size: 48px;
-      line-height: 48px;
-      font-weight: 600;
-      letter-spacing: -0.025em;
-      text-wrap: balance;
-    }
-
-    .title-2 {
-      font-size: 18px;
-      line-height: 28px;
-      font-weight: 500;
-      text-wrap: pretty;
-    }
-
-    .caption-3 {
+    .error-code {
+      font-family: var(--font-mono);
       font-size: 12px;
       line-height: 16px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
+      font-weight: 500;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
       color: var(--accent);
     }
 
-    .button-md {
-      font-size: 16px;
-      line-height: 24px;
-      font-weight: 600;
+    .error-title {
+      font-family: var(--font-serif);
+      font-size: 42px;
+      line-height: 48px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      text-wrap: balance;
+    }
+
+    .lead {
+      font-size: 17px;
+      line-height: 26px;
+      color: var(--text-secondary);
+      text-wrap: pretty;
     }
 
     .card {
@@ -105,16 +102,12 @@
       max-width: 680px;
       background-color: var(--bg-surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-3xl);
+      border-radius: var(--radius-lg);
       padding: var(--space-600);
       display: flex;
       flex-direction: column;
       align-items: flex-start;
       gap: var(--space-300);
-    }
-
-    .lead {
-      color: var(--text-secondary);
     }
 
     .actions {
@@ -127,8 +120,11 @@
       display: inline-flex;
       align-items: center;
       gap: var(--space-75);
-      padding: var(--space-75) var(--space-100);
-      border-radius: var(--radius-lg);
+      padding: 10px 16px;
+      font-size: 15px;
+      line-height: 20px;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
       border: 1px solid transparent;
       transition:
         background-color var(--duration-ui) var(--ease),
@@ -137,7 +133,7 @@
     }
 
     .btn:active {
-      transform: scale(0.98);
+      transform: scale(0.99);
     }
 
     .btn-primary {
@@ -148,7 +144,6 @@
 
     .btn-primary:hover {
       background-color: var(--bg-ink-hover);
-      transform: translateY(-2px);
     }
 
     .btn-secondary {
@@ -160,12 +155,11 @@
     .btn-secondary:hover {
       background-color: var(--bg-surface-hover);
       border-color: var(--text-primary);
-      transform: translateY(-2px);
     }
 
     .icon-sm {
-      width: 16px;
-      height: 16px;
+      width: 15px;
+      height: 15px;
       flex-shrink: 0;
     }
 
@@ -174,7 +168,7 @@
         padding: var(--space-200);
       }
 
-      .heading-2 {
+      .error-title {
         font-size: 30px;
         line-height: 36px;
       }
@@ -187,22 +181,22 @@
 </head>
 <body>
   <main class="card">
-    <span class="caption-3">IT Finance · Ошибка 404</span>
-    <h1 class="heading-2">Страница не найдена</h1>
-    <p class="title-2 lead">
+    <span class="error-code">IT Finance · Ошибка 404</span>
+    <h1 class="error-title">Страница не найдена</h1>
+    <p class="lead">
       Возможно, ссылка устарела или адрес набран с ошибкой. Карта базы знаний на Boosty, открытые каналы и форматы работы собраны на главной странице.
     </p>
     <div class="actions">
-      <a href="/" class="btn btn-primary button-md">
+      <a href="/" class="btn btn-primary">
         <svg class="icon-sm" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <polyline points="160 208 80 128 160 48"></polyline>
         </svg>
         Вернуться на главную
       </a>
-      <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="btn btn-secondary button-md">
+      <a href="https://t.me/it_finances" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
         Канал @it_finances
       </a>
-      <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="btn btn-secondary button-md">
+      <a href="https://boosty.to/itfinance" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
         База знаний на Boosty
       </a>
     </div>
